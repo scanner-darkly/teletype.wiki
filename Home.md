@@ -1,1 +1,2 @@
-Welcome to the teletype wiki!
+temporary wiki for Grid / Teletype integration
+start here: [[GRID-INTEGRATION]]
