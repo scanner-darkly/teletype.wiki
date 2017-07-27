@@ -155,8 +155,8 @@ The last 2 lines are responsible for updating the outputs - they are exactly the
 
 You can try it now but to save on replugging let's just add the rest, starting with track mutes. We'll use 6 left buttons in row 8 for that. Add 2 more lines to the Init script:
 
-`G.BTN 113 1 8 1 1 1 8 0`  
-`G.BTNX 5 1 0 8 0`  
+`G.BTN 113 1 8 1 1 1 4 0`  
+`G.BTNX 5 1 0 4 0`  
 
 change 7 to:
 
@@ -167,8 +167,18 @@ change 7 to:
 
 --
 
-I:
-G.BTN 128 16 8 1 1 1 4 2
+I:  
+`G.BTN 128 16 8 1 1 1 4 2`
 
-2:
-M.ACT G.BTN.V 128
+2:  
+`M.ACT G.BTN.V 128`
+
+One improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
+
+### GROUPS
+
+### FADERS
+
+### X/Y Pad
+
+### GAME OF LIFE
