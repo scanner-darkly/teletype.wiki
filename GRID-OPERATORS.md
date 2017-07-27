@@ -1,3 +1,17 @@
+### USAGE
+
+Controls are referenced by ids. Buttons can use ids from `1` to `128`, faders can use ids from `1` to `64`. Controls can overlap, and presses are processed by all controls that include that grid button. `G.LED` and `G.REC` will be applied on top of everything else. 
+
+Defining a control enables it. Disabling a control will hide it. Disabling a group disables all controls within that group. `G.LED` and `G.REC` cannot be disabled, instead they have to be cleared.
+
+`x` and `y` specify the top left corner, `x` is the horizontal coordinate between `1` (left) and `16` (right),`y` is the vertical coordinate between `1` (top) and `16` (bottom). `w` and `h` are width and height. `level` is the brightness level between `0` (completely off) and `15` (the brightest). There are two special brightness levels: `-1` (dim) and `-2` (brighten).
+
+A control can only belong to one group at a time. Operators that don't take groups as a parameter will use the currently selected group set with `G.GRP`.
+
+For script parameter possible values can be `1-10`, where `9` is Metro and `10` is Init. Same script can be shared by multiple controls, in which case take advantage of the ops that give you the value or the id of the last control pressed.
+
+***
+
 ### GENERAL
 
 `G.RST`  
