@@ -1,4 +1,4 @@
-### general
+### GENERAL
 
 `G.RST`  
 full reset (reset all controls to defaults, clear all LEDs, reset dim level)
@@ -14,7 +14,7 @@ rotate grid 180 degrees
 
 ***
 
-### groups
+### GROUPS
 
 `G.GRP id`  
 set the current group
@@ -36,7 +36,7 @@ get the last group that received input
 
 ***
 
-### LEDs / rectangles
+### LEDS / RECTANGLES
 
 _to dim set level to -1_  
 _to brighten set level to -2_  
@@ -53,7 +53,7 @@ draw a rectangle (use width or height of 1 for lines)
 
 ***
 
-### buttons
+### BUTTONS
 
 `G.BTN id x y w h latch level script`  
 initialize a button in the current group and assign a script  
@@ -95,7 +95,7 @@ set level for all buttons in the group
 
 ***
 
-### faders
+### FADERS
 
 `G.FDR id x y w h dir level script`  
 initialize fader in the current group and assign a script  
@@ -147,7 +147,7 @@ applies to all faders within that group
 
 ***
 
-### X/Y pad
+### X/Y PAD (work in progress)
 
 `G.XYP`  
 `G.GXYP`  
@@ -168,7 +168,7 @@ applies to all faders within that group
   
 ***
  
-### Game of Life
+### GAME OF LIFE (work in progress)
 
 `G.GOL`  
 `G.GGOL`  
