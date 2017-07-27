@@ -6,7 +6,7 @@ Since everything is scriptable, many different user interfaces are possible, adj
 
 **Important warning**: teletype is not able to provide sufficient power (even to smaller grids), so if you want to use this functionality you **must** use a [monome switch](http://monome.org/docs/modular/switch/) or some other way to power your grid externally (such as ext5v or the [offworld USB power](https://llllllll.co/t/offworld-2-usb-power-utility)).
 
-## BASIC VISUALIZATIONS
+[[BASIC VISUALIZATIONS]]
 
 Let's start with some basic drawing. Open the Metro script and enter the following command:
 
