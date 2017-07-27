@@ -59,4 +59,4 @@ With `G.BTNX` we're telling teletype to create 3 more buttons, each one shifted 
 
 As a final exercise for this study, try changing button type to momentary.
 
-next: [[TRIGGER SEQUENCER]]
+**next: [[TRIGGER SEQUENCER]]**
