@@ -28,4 +28,4 @@ Just by using these 3 operators you can now visualize your scene with the grid. 
 
 Or you could do something more interesting - how about drawing rectangles with random coordinates and random size where each script uses a different brightness level?
 
-next: [[BUTTONS]]
+**next: [[BUTTONS]]**
