@@ -58,3 +58,5 @@ with this:
 With `G.BTNX` we're telling teletype to create 3 more buttons, each one shifted by 4 horizontally and 0 vertically. We also have a parameter for level (5) - this allows you to use different background levels for odd and even buttons. The last parameter is the script increment - here it's 0, which means buttons 2-4 will use the same script as button 1. If we wanted them to be assigned to scripts 2-4 instead we would set the script increment to 1.
 
 As a final exercise for this study, try changing button type to momentary.
+
+next: [[TRIGGER SEQUENCER]]
