@@ -109,7 +109,7 @@ We'll start with the foundation. We need to create 6*16 = 96 buttons. We have to
 
 We already know how to create multiple buttons at once, but we can't use that op to create a grid of buttons, so we'll have to create it row by row. To do so we can take advantage of calling a script from a loop. Enter the following:
 
-Init script:  
+I:  
 `L 1 6: SCRIPT 8`
 
 8:  
@@ -141,29 +141,29 @@ But first we need to find ids that haven't been used yet. Since we used 1-96 for
 
 Back to row 7 - open the Init script and add the following:
 
-G.BTN 97 1 7 1 1 0 4 1
-G.BTNX 15 1 0 0 0
+`G.BTN 97 1 7 1 1 0 4 1`  
+`G.BTNX 15 1 0 0 0`
 
 This creates a row of momentary buttons assigned to script 1, which we edit to contain the following:
 
-M.RESET
-Z - G.BTNI 96
-G.GBTN.L 1 4 4
-L 1 6: SCRIPT 7
+`M.RESET`  
+`Z - G.BTNI 96`  
+`G.GBTN.L 1 4 4`  
+`L 1 6: SCRIPT 7`  
 
 The last 2 lines are responsible for updating the outputs - they are exactly the same the Metro script uses. The first 2 lines reset the Metro timer and set Z to the position determined by the id of the last pressed button (since row 7 button ids are 97 - 112 we need to subtract 96).
 
-Let's add track mutes. We'll use 6 left buttons in row 8. 
+You can try it now but to save on replugging let's just add the rest, starting with track mutes. We'll use 6 left buttons in row 8 for that. Add 2 more lines to the Init script:
 
-I:
-G.BTN 113 1 8 1 1 1 8 0
-G.BTNX 5 1 0 8 0
+`G.BTN 113 1 8 1 1 1 8 0`  
+`G.BTNX 5 1 0 8 0`  
 
 change 7 to:
-D + Z * 16 - I 1
-A G.BTN.V + 112 Z
-IF A: TR.P I G.BTN.V D
-IF A: G.BTN.L D 8
+
+`D + Z * 16 - I 1`  
+`A G.BTN.V + 112 Z`  
+`IF A: TR.P I G.BTN.V D`  
+`IF A: G.BTN.L D 8`  
 
 --
 
