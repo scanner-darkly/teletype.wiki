@@ -78,3 +78,5 @@ That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, j
 Another improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
 
 **next: [[GROUPS]]**
+
+see it in action here: https://www.instagram.com/p/BXCbE1sgS-D
