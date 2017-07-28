@@ -59,10 +59,10 @@ You can try it now but to save on replugging let's just add the rest, starting w
 change lines 2&3 in script 7 to:
 
 `A G.BTN.V + 112 I`  
-`IF A: TR.P I G.BTN.V D`  
+`TR I * A G.BTN.V D`  
 `IF A: G.BTN.L D 8`  
 
-`A` will have the button state for row `I`, so if the button is pressed the output will get updated, otherwise it'll be muted.
+`A` will have the button state for row `I`, so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the 2nd line above with `IF A: TR.P I G.BTN.V D`).
 
 Finally, let's add a start/stop button. We'll use the rightmost button in row 8 for that. Initialize it in the Init script by adding the following:
 
@@ -77,6 +77,7 @@ That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, j
 
 Another improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
 
-**next: [[GROUPS]]**
+_see the trigger sequencer in action: https://www.instagram.com/p/BXCbE1sgS-D_  
+_download the full scene here: https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/tt00.txt_
 
-see it in action here: https://www.instagram.com/p/BXCbE1sgS-D
+**next: [[GROUPS]]**
