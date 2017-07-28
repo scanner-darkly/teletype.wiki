@@ -191,7 +191,7 @@ applies to all faders within that group
 `G.GOL.EN`  
 `G.GOL.L`  
 `G.GOL.V`  
-`G.GOL.DEN`  
+`G.GOL.DENS`  
   
 `G.GOL.CLK`  
 `G.GOL.RND`  
