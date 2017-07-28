@@ -21,10 +21,10 @@ full reset (reset all controls to defaults, clear all LEDs, reset dim level)
 clear all LEDs
 
 `G.DIM level`  
-set dim level 0..14 (higher values dim more). to remove set to 0
+set dim level `0..14` (higher values dim more). to remove set to `0`
 
 `G.ROTATE 1/0`  
-rotate grid 180 degrees
+rotate grid `180` degrees
 
 ***
 
@@ -60,31 +60,31 @@ _to clear set level to -3_
 set LED to level
 
 `G.LED.C x y`  
-clear LED (same as using G.LED with level -3)
+clear LED (same as using `G.LED` with level `-3`)
 
 `G.REC x y w h fill border`  
-draw a rectangle (use width or height of 1 for lines)
+draw a rectangle (use width or height of `1` for lines)
 
 ***
 
 ### BUTTONS
 
 `G.BTN id x y w h latch level script`  
-initialize a button in the current group and assign a script  
-set latch to 0 for momentary, any other value for latching
+initialize a button in the current group and assign a script (`0` for no script)  
+set `latch` to `0` for momentary, any other value for latching
 
 `G.GBTN group id x y w h latch level script`  
 same as above but with group parameter
 
 `G.BTNX count x_inc y_inc even_level script_inc`  
 create multiple buttons using the latest initialized button parameters  
-script assignments incremented if script_inc is not 0  (use 0 to use the same script)
+script assignments incremented if `script_inc` is not `0`  (use `0` to use the same script)
 
 `G.BTN.EN id 1/0`  
 enable/disable
 
 `G.BTN.V id value`  
-get or set value. 1 means the button is pressed, 0 not pressed
+get or set value. `1` means the button is pressed, `0` not pressed
 
 `G.BTN.L id level`  
 set level
@@ -99,7 +99,7 @@ get value of the last pressed
 set level of the last pressed
 
 `G.BTN.SW id`  
-set value for specified button to 1, set it to 0 for all others within the same group
+set value for specified button to `1`, set it to `0` for all others within the same group
 
 `G.GBTN.V group value`  
 set value for all buttons in the group
@@ -112,21 +112,21 @@ set level for all buttons in the group
 ### FADERS
 
 `G.FDR id x y w h dir level script`  
-initialize fader in the current group and assign a script  
-set dir to 0 for horizontal, 1 for vertical
+initialize fader in the current group and assign a script (`0` for no script)  
+set dir to `0` for horizontal, `1` for vertical
 
 `G.GFDR group id x y w h dir level script`  
 same as above but with group parameter
 
 `G.FDRX count x_inc y_inc even_level script_inc`  
 create multiple faders using the latest initialized fader parameters  
-script assignment incremented if script_inc is not 0  (use 0 to use the same script)
+script assignment incremented if `script_inc` is not `0`  (use `0` to use the same script)
 
 `G.FDR.EN id 1/0`  
 enable/disable
 
 `G.FDR.V id value`  
-get/set value scaled to fader min max (set range with G.GFDR.RN)
+get/set value scaled to fader min max (set range with `G.GFDR.RN`)
 
 `G.FDR.N id value`  
 get/set value in grid units
@@ -138,10 +138,10 @@ set background level
 get id of last pressed
 
 `G.FDRV`  
-get value of last pressed
+get value of last pressed scaled to fader min max
 
 `G.FDRN`  
-get value of last pressed in grid units
+get value of last pressed
 
 `G.FDRL level`  
 set level of last pressed
@@ -156,7 +156,7 @@ set value for all faders in group
 set level for all faders in group
 
 `G.GFDR.RN group min max`  
-set range for fader values (by default 0..16383)  
+set range for fader values (by default `0..16383`)  
 applies to all faders within that group
 
 ***
