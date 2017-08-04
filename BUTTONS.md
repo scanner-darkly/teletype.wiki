@@ -33,9 +33,9 @@ We are setting the trigger output 1 to the current value of button 1. For button
 
 What if we want to add more buttons so that we can control all 4 trigger outputs? We could create 3 more buttons and assign them to scripts 2-4, which is not very efficient. Instead, let's assign them all to the same script. First, let's add the buttons:
 
-`G.BTN 2 5 1 2 2 1 5 1`  
-`G.BTN 3 9 1 2 2 1 5 1`  
-`G.BTN 4 13 1 2 2 1 5 1`
+`G.BTN 2 3 1 2 2 1 5 1`  
+`G.BTN 3 5 1 2 2 1 5 1`  
+`G.BTN 4 7 1 2 2 1 5 1`
 
 Now change script 1 to this:
 
@@ -43,19 +43,18 @@ Now change script 1 to this:
 
 If you try it with the grid now you should have 4 buttons controlling 4 outputs with one script. This is possible due to special shortcut ops: `G.BTNI` gives you the id of the last pressed button, and `G.BTNV` gives you its value (you could also use `G.BTN.V G.BTNI` for the latter but `G.BTNV` is shorter and easier to remember).
 
-This is great, but we still had to use 4 commands to create 4 buttons. Since this is something we'd want to put in the Init script we want this to be as short as possible as well. This is where `G.BTNX` op will be handy - it creates multiple copies of the last created button. So we can replace this:
+This is great, but we still had to use 4 commands to create 4 buttons. Since this is something we'd want to put in the Init script we want this to be as short as possible as well. This is where `G.BTX` op will be handy - it creates multiple buttons with one op. So we can replace this:
 
 `G.BTN 1 1 1 2 2 1 5 1`  
-`G.BTN 2 5 1 2 2 1 5 1`  
-`G.BTN 3 9 1 2 2 1 5 1`  
-`G.BTN 4 13 1 2 2 1 5 1`
+`G.BTN 2 3 1 2 2 1 5 1`  
+`G.BTN 3 5 1 2 2 1 5 1`  
+`G.BTN 4 7 1 2 2 1 5 1`
 
 with this:
 
-`G.BTN 1 1 1 2 2 1 5 1`  
-`G.BTNX 3 4 0 5 0`
+`G.BTX 1 1 1 2 2 1 5 1 4 1`
 
-With `G.BTNX` we're telling teletype to create 3 more buttons, each one shifted by 4 horizontally and 0 vertically. We also have a parameter for level (5) - this allows you to use different background levels for odd and even buttons. The last parameter is the script increment - here it's 0, which means buttons 2-4 will use the same script as button 1. If we wanted them to be assigned to scripts 2-4 instead we would set the script increment to 1.
+The first 8 parameters are the same as used by `G.BTN`: `id x y w h latch level script`. There are 2 extra parameters which specify how many buttons in a row and how many rows we need. Here we're telling teletype to create a 4x1 block of buttons. Buttons created this way are placed next to each other and share the same width, height, background level, latch option and script assignment (the ids will be incremented sequentially). We will take advantage of this op in the next study when we create a trigger sequencer.
 
 As a final exercise for this study, try changing button type to momentary.
 
