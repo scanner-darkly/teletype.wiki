@@ -1,36 +1,29 @@
 While `G.BTN` is useful it seems it would be difficult to create anything more complex than just a few buttons controlling a few things. Let's try something significantly more complex to both prove that it's possible and show that it can be done with just a few lines. Let's build a 6 track 16 step trigger sequencer!
 
-We'll start with the foundation. We need to create 6*16 = 96 buttons. We have to make sure each button has a different id - if you execute `G.BTN` with an id that was already used for a different button you will lose that previous button. It's also a good idea to use ids that will allow us to find a button for a specific track and a specific step, which we'll need later. Let's arrange ids by rows. First row (or track) will use buttons 1-16, second row - buttons 17-32 etc.
-
-We already know the op to create multiple buttons at once, but we can't use it to create a grid of buttons, so we'll have to create it row by row. To do so we can take advantage of calling a script from a loop. Enter the following:
+We'll start with the foundation. We'll use the top 6 rows as our 6 tracks with 16 steps each. We already know the op to create multiple buttons at once - `G.BTX`. Open the Init script and add the following:
 
 I:  
-`L 1 6: SCRIPT 8`
+`G.BTN 1 1 1 1 1 1 4 0 16 6`
 
-8:  
-`D + 1 * 16 - I 1`  
-`G.BTN D 1 I 1 1 1 4 0`  
-`G.BTNX 15 1 0 4 0`
-
-Script 8 creates a row of buttons where `I` is the row number (and also our `y` coordinate), and `D` is set to the id of the first button in each row - 1, 17, 33 etc. Execute the Init script (by pressing `F10`) and give it a try with the grid - you should see the top 6 rows dimly lit, and you can press anywhere to turn that step on.
-
-Now we need to make it move and update the outputs. We will use the Metro script:
+Execute the script (by pressing `F10`) and give it a try with the grid - you should see the top 6 rows dimly lit, and you can press anywhere to turn that step on. The buttons don't do anything yet - we didn't even assign a script to them. That's because for sequencer functionality we don't actually need to trigger any actions when steps are changed, we just need to know their state (if they're "on" or "off") for the current sequencer step. Let's store the current step in variable `Z` and use the Metro script to update the step and update the outputs accordingly:
 
 M:  
 `Z WRAP + Z 1 1 16`  
 `G.GBTN.L 1 4 4`  
 `L 1 6: SCRIPT 7`
 
-`Z` is the current step incremented on each Metro tick (`WRAP` makes sure it stays within the 1..16 range). We will cover `G.GBTN.L` later when we talk about groups, for now let's just say it will change the background level on all buttons to 4. We are using our trick with a loop calling another script again - the actual work is done in script 7, which is executed for each row:
+We increment `Z` and use `WRAP` to make it go to step 1 after step 16. We will cover `G.GBTN.L` later when we talk about groups, for now let's just say it will change the background level on all buttons to 4. The last line doesn't do anything yet but it will when we make script 7 update the output for a row indicated by variable `I`, and then our loop will do it for each of the 6 rows:
 
 7:  
 `D + Z * 16 - I 1`  
 `TR I G.BTN.V D`  
 `G.BTN.L D 8`
 
-Script 7 updates each trigger output based on the corresponding button state. To do so we need to find the button id for a given row (`I`) and a given step (`Z`) - this formula is similar to the one we used in script 8, but here instead of 1 to get the first button in each row we add `Z` to get the button for the current step.
+Here we update a trigger output `I` based on the corresponding button state. To do so we need to find the button id for a given row (`I`) and a given step (`Z`). As you recall we used `G.BTX` to create 6 rows of 16 buttons. We used id 1 for the first button. `G.BTX` increments ids sequentially, row by row. So in the first row we have buttons 1..16, in the 2nd row we have buttons 17..32 and so on. So to find our button we need to add the current step (`Z`) and for each row starting with 2nd we also need to add 16. That's exactly what the formula in the first line does.
 
 Once we have the id we can update the corresponding output based on the button state. This will work as a gate sequencer, if you prefer triggers replace the 2nd line with `IF G.BTN.V D: TR.P I`. The last line contains a new op - `G.BTN.L`, which sets the background level for the specified button, so that we can see which step we are on at the moment.
+
+--
 
 Try it now - at this point it's already a fully working 6 track sequencer done in only 10 lines! We could easily make it into an 8 track sequencer by changing the loops above to `L 1 8`, but we're saving the last 2 rows for extra functionality. Let's use row 7 to jump to any step.
 
