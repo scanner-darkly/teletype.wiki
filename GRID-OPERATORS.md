@@ -73,12 +73,9 @@ draw a rectangle (use width or height of `1` for lines)
 initialize a button in the current group and assign a script (`0` for no script)  
 set `latch` to `0` for momentary, any other value for latching
 
-`G.GBTN group id x y w h latch level script`  
-same as above but with group parameter
-
-`G.BTNX count x_inc y_inc even_level script_inc`  
-create multiple buttons using the latest initialized button parameters  
-script assignments incremented if `script_inc` is not `0`  (use `0` to use the same script)
+`G.BTX id x y w h latch level script x_count y_count`  
+create a block of `count_x` buttons wide and `count_y` buttons tall  
+ids are incremented sequentially
 
 `G.BTN.EN id 1/0`  
 enable/disable
@@ -115,12 +112,9 @@ set level for all buttons in the group
 initialize fader in the current group and assign a script (`0` for no script)  
 set dir to `0` for horizontal, `1` for vertical
 
-`G.GFDR group id x y w h dir level script`  
-same as above but with group parameter
-
-`G.FDRX count x_inc y_inc even_level script_inc`  
-create multiple faders using the latest initialized fader parameters  
-script assignment incremented if `script_inc` is not `0`  (use `0` to use the same script)
+`G.FDX id x y w h dir level script count_x count_y`  
+create a block of faders `count_x` faders wide and `count_y` faders tall  
+ids are incremented sequentially
 
 `G.FDR.EN id 1/0`  
 enable/disable
