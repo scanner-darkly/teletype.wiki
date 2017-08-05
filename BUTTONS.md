@@ -54,7 +54,7 @@ with this:
 
 `G.BTX 1 1 1 2 2 1 5 1 4 1`
 
-The first 8 parameters are the same as used by `G.BTN`: `id x y w h latch level script`. There are 2 extra parameters which specify how many buttons in a row and how many rows we need. Here we're telling teletype to create a 4x1 block of buttons. Buttons created this way are placed next to each other and share the same width, height, background level, latch option and script assignment (the ids will be incremented sequentially). We will take advantage of this op in the next study when we create a trigger sequencer.
+The first 8 parameters are the same as used by `G.BTN`: `id x y w h latch level script`. There are 2 extra parameters which specify how many columns and rows we need. Here we're telling teletype to create a 4x1 block of buttons. Buttons created this way are placed next to each other and share the same width, height, background level, latch option and script assignment (the ids will be incremented sequentially). We will take advantage of this op in the next study when we create a trigger sequencer.
 
 As a final exercise for this study, try changing button type to momentary.
 
