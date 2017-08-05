@@ -71,7 +71,7 @@ It's assigned to script 2 which simply updates `M.ACT` based on the button state
 2:  
 `M.ACT G.BTN.V 128`
 
-That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 12 lines. That lives enough room to add more features - as an exercise, try using a trigger input as a reset, add a button to switch direction, another to quantize jumps, control the rate with the `PARAM` knob or clock it externally. 
+That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 12 lines. That leaves enough room to add more features - as an exercise, try using a trigger input as a reset, add a button to switch direction, another to quantize jumps, control the rate with the `PARAM` knob or clock it externally. 
 
 Another improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
 
