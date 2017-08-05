@@ -60,7 +60,7 @@ Finally, let's add a start/stop button. We'll use the rightmost button in row 8 
 ...  
 113..128  
 
-We're not using ids 113-127 here but if we want to use them later having this consistent identification will help us remember which ids are used for what.
+We're not using ids 113-127 yet but if we want to use them later having this consistent identification will help us remember where each button is located and what each button does.
 
 Initialize the start/stop button in the Init script by adding the following:
 
