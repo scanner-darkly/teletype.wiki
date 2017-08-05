@@ -55,14 +55,14 @@ change lines 2&3 in script 7 to:
 
 Finally, let's add a start/stop button. We'll use the rightmost button in row 8 for that. The next available id is 119 but let's use 128 instead. You are free to choose whichever ids work best but it helps having a consistent convention - in our case we've been using sequential ids where ids increment horizontally left to right, row by row:
 
-`1..16`  
-`17..32`  
-`...`  
-`113..128`  
+1..16  
+17..32  
+...  
+113..128  
 
 We're not using ids 113-127 here but if we want to use them later having this consistent identification will help us remember which ids are used for what.
 
-Initialize it in the Init script by adding the following:
+Initialize the start/stop button in the Init script by adding the following:
 
 `G.BTN 128 16 8 1 1 1 4 2`
 
