@@ -73,8 +73,8 @@ draw a rectangle (use width or height of `1` for lines)
 initialize a button in the current group and assign a script (`0` for no script)  
 set `latch` to `0` for momentary, any other value for latching
 
-`G.BTX id x y w h latch level script x_count y_count`  
-create a block of `count_x` buttons wide and `count_y` buttons tall  
+`G.BTX id x y w h latch level script columns rows`  
+create a block of buttons with the specified number of columns and rows  
 ids are incremented sequentially
 
 `G.BTN.EN id 1/0`  
@@ -112,8 +112,8 @@ set level for all buttons in the group
 initialize fader in the current group and assign a script (`0` for no script)  
 set dir to `0` for horizontal, `1` for vertical
 
-`G.FDX id x y w h dir level script count_x count_y`  
-create a block of faders `count_x` faders wide and `count_y` faders tall  
+`G.FDX id x y w h dir level script columns rows`  
+create a block of faders with the specified number of columns and rows  
 ids are incremented sequentially
 
 `G.FDR.EN id 1/0`  
