@@ -51,7 +51,7 @@ change lines 2&3 in script 7 to:
 `TR I * A G.BTN.V D`  
 `IF A: G.BTN.L D 8`  
 
-`A` will have the mute button state for track `I` (button id for track 1 mute is 112, for row 2 - 113 and so on), so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the 2nd line above with `IF A: TR.P I G.BTN.V D`).
+`A` will have the mute button state for track `I` (button id for track 1 mute is 112, for track 2 - 113 and so on), so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the 2nd line above with `IF A: TR.P I G.BTN.V D`).
 
 Finally, let's add a start/stop button. We'll use the rightmost button in row 8 for that. The next available id is 119 but let's use 128 instead. You are free to choose whichever ids work best but it helps having a consistent convention - in our case we've been using sequential ids where ids increment horizontally left to right, row by row:
 
