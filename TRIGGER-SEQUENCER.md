@@ -3,14 +3,14 @@ While `G.BTN` is useful it seems it would be difficult to create anything more c
 We'll start with the foundation. We'll use the top 6 rows as 6 tracks with 16 steps each. Each step is a separate button. We already know the op to create multiple buttons at once - `G.BTX`. Open the Init script and add the following:
 
 I:  
-`G.BTN 1 1 1 1 1 1 4 0 16 6`
+`G.BTX 1 1 1 1 1 1 4 0 16 6`
 
 As a reminder, the parameters are `id x y w h latch level script columns rows`. We are creating a 16x6 block of 1x1 latching buttons starting with the top left corner (coordinates 1,1), the background level of 4 and no script assigned to them. Execute the Init script (by pressing `F10`) and give it a try with the grid - you should see the top 6 rows dimly lit, and you can press anywhere to turn that step on. The buttons don't do anything yet - we didn't even assign a script to them. That's because for sequencer functionality we don't actually need to trigger any actions when steps are changed, we just need to know their state (if they're "on" or "off") for the current sequencer step. Let's store the current step in variable `Z` and use the Metro script to update the step and update the outputs accordingly:
 
 M:  
 `Z WRAP + Z 1 1 16`  
 `G.GBTN.L 1 4 4`  
-`L 1 6: SCRIPT 7`
+`L 1 6: SCRIPT 8`
 
 We increment `Z` and use `WRAP` so that it goes back to step 1 after step 16. We will cover `G.GBTN.L` later when we talk about groups, for now let's just say it will change the background level on all the buttons to 4. The last line doesn't do anything yet but it will when we make script 8 update the output for a row indicated by variable `I`, and then our loop will do it for each of the 6 rows:
 
