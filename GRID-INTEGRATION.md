@@ -6,13 +6,13 @@ Since everything is scriptable, many different user interfaces are possible, adj
 
 ***
 
-Complete grid op reference:  
-[[GRID OPERATORS]]
-
-***
-
 Grid studies:  
 [[BASIC VISUALIZATIONS]]  
 [[BUTTONS]]  
 [[TRIGGER SEQUENCER]]  
 [[GROUPS]]
+
+***
+
+Complete grid op reference:  
+[[GRID OPERATORS]]
