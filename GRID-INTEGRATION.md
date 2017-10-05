@@ -9,6 +9,7 @@ Since everything is scriptable, many different user interfaces are possible, adj
 Grid studies:  
 [[BASIC VISUALIZATIONS]]  
 [[BUTTONS]]  
+[[STARTING SIMPLE]]  
 [[TRIGGER SEQUENCER]]  
 [[GROUPS]]
 
