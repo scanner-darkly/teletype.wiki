@@ -51,7 +51,7 @@ and change the last line in script 8 to:
 `A G.BTN.V + 112 Y`  
 `TR + Y 1 * A G.BTN.V D`  
 
-`A` will have the state of the mute button for track `Y`, so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the 2nd line above with `IF A: TR.P + Y 1 G.BTN.V D`). Remember, by default newly defined buttons will be off, don't forget to press these buttons, otherwise your tracks will be muted! By the way, button state is saved with the scene (both to flash and USB), so it will remember which tracks were muted. If you prefer to always start with unmuted tracks just add `G.GBTN.V 0 1` to the Init script.
+`A` will have the state of the mute button for track `Y`, so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the 2nd line above with `IF A: TR.P + Y 1 G.BTN.V D`). Remember, by default newly defined buttons will be off, don't forget to press these buttons, otherwise your tracks will be muted! By the way, button state is saved with the scene (both to flash and USB), so it will remember which tracks were muted. If you prefer to always start with unmuted tracks just add `L 112 117: G.GBTN.V I 1` to the Init script.
 
 Finally, let's add a start/stop button. We'll use the rightmost button in row 8 for that. The next available id is 118 but let's use 127 instead. You are free to choose whichever ids work best but it helps having a consistent convention - in our case we've been using sequential ids where ids increment horizontally left to right, row by row:
 
