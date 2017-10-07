@@ -34,9 +34,9 @@ But first we need to find ids that haven't been used yet. Since we used 0-95 for
 This creates a row of momentary buttons assigned to script 1, which we edit to contain the following:
 
 1:  
-`Z - G.BTNI 96`  
+`Z - G.BTNI 97`  
 
-This sets the current step (`Z`) to the position determined by the id of the last pressed button. Since we used buttons 96-111 for this we need to subtract 96 to get the actual step number. The jump will happen on the next step, if you want it to be immediate add the following (the last 2 lines will update the outputs - they are the same as in the Metro script):
+This sets the current step (`Z`) to the position determined by the id of the last pressed button. Since we used buttons 96-111 for this we need to subtract 96 to get the actual step number, but we subtract 97 because we want to be on the previous step before the next clock. If you want the jump to be immediate change it to 96 and add the following (the last 2 lines will update the outputs - they are the same as in the Metro script):
 
 `M.RESET`  
 `G.GBTN.L 0 4 4`  
@@ -51,7 +51,7 @@ and change the last line in script 8 to:
 `A G.BTN.V + 112 Y`  
 `TR + Y 1 * A G.BTN.V D`  
 
-`A` will have the state of the mute button for track `Y`, so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the last line with `IF * A G.BTN.V D: TR.P + Y 1`). Remember, by default newly defined buttons will be off, don't forget to press these buttons, otherwise your tracks will be muted! By the way, button state is saved with the scene (both to flash and USB), so it will remember which tracks were muted. If you prefer to always start with unmuted tracks just add `L 112 117: G.GBTN.V I 1` to the Init script.
+`A` will have the state of the mute button for track `Y`, so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the last line with `IF * A G.BTN.V D: TR.P + Y 1`). Remember, by default newly defined buttons will be off, don't forget to press these buttons, otherwise your tracks will be muted! By the way, button state is saved with the scene (both to flash and USB), so it will remember which tracks were muted. If you prefer to always start with unmuted tracks just add `L 112 117: G.BTN.V I 1` to the Init script.
 
 Finally, let's add a start/stop button. We'll use the rightmost button in row 8 for that. The next available id is 118 but let's use 127 instead. You are free to choose whichever ids work best but it helps having a consistent convention - in our case we've been using sequential ids where ids increment horizontally left to right, row by row:
 
@@ -73,11 +73,15 @@ It's assigned to script 2 which simply updates `M.ACT` based on the button state
 2:  
 `M.ACT G.BTNV`
 
-Don't forget to execute the Init script before you reconnect the grid. That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 9 lines. That leaves enough room to add more features - as an exercise, try using a trigger input as a reset (hint: you just set Z to 15), add a button to switch direction, control the rate with the `PARAM` knob or clock it externally. 
+Don't forget to execute the Init script before you reconnect the grid. One last thing - this is driven by Metro clock, we want to be able to change speed without reconnecting the grid. Let's use the knob for that - add this to the Metro:
+
+`M SCALE 0 16383 500 50 PARAM`  
+
+That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 9 lines. That leaves enough room to add more features - as an exercise, try using a trigger input as a reset (hint: you just set Z to 15), add a button to switch direction, control the rate with the `PARAM` knob or clock it externally. 
 
 Another improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
 
 _see the trigger sequencer in action: https://www.instagram.com/p/BXCbE1sgS-D_  
-_download the full scene here: https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/tt00.txt_
+_download the complete scene: [grid sequencer](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/grid_sequencer.txt) | [trigger sequencer](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/trigger_sequencer.txt)_
 
 **next: [[GROUPS]]**
