@@ -55,11 +55,10 @@ and change the last line in script 8 to:
 
 Finally, let's add a start/stop button. We'll use the rightmost button in row 8 for that. The next available id is 118 but let's use 127 instead. You are free to choose whichever ids work best but it helps having a consistent convention - in our case we've been using sequential ids where ids increment horizontally left to right, row by row:
 
-0..15  
-16..31  
-...  
-112..127  
-...
+`0..15`  
+`16..31`  
+`...`  
+`112..127`  
 
 We're not using ids 118-255 yet but if we want to use them later having this consistent identification will help us remember where each button is located and what each button does.
 
