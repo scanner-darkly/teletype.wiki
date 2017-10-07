@@ -76,7 +76,7 @@ Don't forget to execute the Init script before you reconnect the grid. One last 
 
 `M SCALE 0 16383 500 50 PARAM`  
 
-That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 9 lines. That leaves enough room to add more features - as an exercise, try using a trigger input as a reset (hint: you just set Z to 15), add a button to switch direction, control the rate with the `PARAM` knob or clock it externally. 
+That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 9 lines. That leaves enough room to add more features - as an exercise, try using a trigger input as a reset, add a button to switch direction or clock it externally. 
 
 Another improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
 
