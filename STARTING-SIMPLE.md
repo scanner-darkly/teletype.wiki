@@ -98,6 +98,8 @@ We clear the whole column first and then draw a dot at `A,B` coordinates. The la
 
 [download the scene](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/lofi_oscilloscope.txt)
 
+[video demo](https://www.instagram.com/p/BZ9dcUKAAw4)
+
 Next we'll try something a bit more complex...
 
 **next: [[TRIGGER SEQUENCER]]**
