@@ -3,17 +3,17 @@ Visualizing things is great, but we want to use grid to control things too. This
 The simplest way to understand how a control works is to try it. But first let's clear the Metro script and 
 clear everything we painted in the previous study by executing `G.CLR`. Open the live edit page and execute the following:
 
-`G.BTN 0 0 0 2 2 1 5 0`
+`G.BTN 1 0 0 2 2 1 5 0`
 
 That's a lot of parameters! Let's plug in the grid and see what this op does. You should see a dimly lit 2x2 square in the top left corner. Press on any buttons within that square - it will light up and stay lit until you press it again. You now have a button!
 
 The button reacts to presses, but other than that it doesn't do anything. Let's change that. Execute the previous command but change the last parameter to 1:
 
-`G.BTN 0 0 0 2 2 1 5 1`
+`G.BTN 1 0 0 2 2 1 5 1`
 
 Open script 1 and enter the following:
 
-`TR 1 G.BTN.V 0`
+`TR 1 G.BTN.V 1`
 
 Plug in the grid again and press on the button. Now when the button is on the trigger output 1 should go high, and when it's off it should go low. You can now generate gates from grid!
 
