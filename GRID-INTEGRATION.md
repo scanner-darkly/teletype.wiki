@@ -11,7 +11,8 @@ Grid studies:
 [[BUTTONS]]  
 [[STARTING SIMPLE]]  
 [[TRIGGER SEQUENCER]]  
-[[GROUPS]]
+[[GROUPS]]  
+[[PAGES]]
 
 ***
 
