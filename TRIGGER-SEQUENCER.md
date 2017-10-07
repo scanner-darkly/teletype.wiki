@@ -23,7 +23,7 @@ Here we update a trigger output for row `Y` (row 0 corresponds to trigger 1 etc,
 
 The next line contains a new op - `G.BTN.L`, which sets the background level to 8 for the specified button, so that we can see which step we are on at the moment. We don't have to change the level of the previous step back to 4 - we already did it in the Metro script (by setting it to 4 for all the buttons).
 
-The last line updates the corresponding output based on the button state. This will work as a gate sequencer as the output will stay on for the whole step duration, if you prefer triggers replace the 2nd line with `IF G.BTN.V D: TR.P + Y 1`. 
+The last line updates the corresponding output based on the button state. This will work as a gate sequencer as the output will stay on for the whole step duration, if you prefer triggers replace the last line with `IF G.BTN.V D: TR.P + Y 1`. 
 
 Try it now - at this point it's already a fully working 6 track sequencer done in only 7 lines! We could easily make it into an 8 track sequencer by changing the loops above to `L 0 7`, but we're saving the last 2 rows for extra functionality. Let's use row 6 to jump to any step.
 
@@ -51,7 +51,7 @@ and change the last line in script 8 to:
 `A G.BTN.V + 112 Y`  
 `TR + Y 1 * A G.BTN.V D`  
 
-`A` will have the state of the mute button for track `Y`, so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the 2nd line above with `IF A: TR.P + Y 1 G.BTN.V D`). Remember, by default newly defined buttons will be off, don't forget to press these buttons, otherwise your tracks will be muted! By the way, button state is saved with the scene (both to flash and USB), so it will remember which tracks were muted. If you prefer to always start with unmuted tracks just add `L 112 117: G.GBTN.V I 1` to the Init script.
+`A` will have the state of the mute button for track `Y`, so if the button is pressed the output will get updated, otherwise it'll be muted (if you're doing the trigger version replace the last line with `IF * A G.BTN.V D: TR.P + Y 1`). Remember, by default newly defined buttons will be off, don't forget to press these buttons, otherwise your tracks will be muted! By the way, button state is saved with the scene (both to flash and USB), so it will remember which tracks were muted. If you prefer to always start with unmuted tracks just add `L 112 117: G.GBTN.V I 1` to the Init script.
 
 Finally, let's add a start/stop button. We'll use the rightmost button in row 8 for that. The next available id is 118 but let's use 127 instead. You are free to choose whichever ids work best but it helps having a consistent convention - in our case we've been using sequential ids where ids increment horizontally left to right, row by row:
 
@@ -63,9 +63,10 @@ Finally, let's add a start/stop button. We'll use the rightmost button in row 8 
 
 We're not using ids 118-255 yet but if we want to use them later having this consistent identification will help us remember where each button is located and what each button does.
 
-Initialize the start/stop button in the Init script by adding the following:
+Initialize the start/stop button in the Init script by adding the following (we will enable it by default):
 
-`G.BTN 127 15 7 1 1 1 4 2`
+`G.BTN 127 15 7 1 1 1 4 2`  
+`G.BTN.V 127 1`  
 
 It's assigned to script 2 which simply updates `M.ACT` based on the button state:
 
