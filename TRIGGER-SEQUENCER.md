@@ -73,7 +73,7 @@ It's assigned to script 2 which simply updates `M.ACT` based on the button state
 2:  
 `M.ACT G.BTNV`
 
-Remember, it will be off by default, so don't forget to press it when you reconnect the grid. That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 9 lines. That leaves enough room to add more features - as an exercise, try using a trigger input as a reset (hint: you just set Z to 15), add a button to switch direction, control the rate with the `PARAM` knob or clock it externally. 
+Don't forget to execute the Init script before you reconnect the grid. That's it - a 6 track 16 step trigger/gate sequencer with a start/stop button, jump to step and individual track mutes, initialized in 4 lines and functionality taking another 9 lines. That leaves enough room to add more features - as an exercise, try using a trigger input as a reset (hint: you just set Z to 15), add a button to switch direction, control the rate with the `PARAM` knob or clock it externally. 
 
 Another improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
 
