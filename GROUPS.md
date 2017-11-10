@@ -9,11 +9,11 @@ In this example button 0 will be assigned to group 0, and button 1 will be assig
 To demonstrate how groups can be useful let's create a group of radio buttons. Whenever one button is pressed whichever button was "on" before should be switch to "off" so that only one button is "on" at any given time. We could program it like this:
 
 I:  
-`G.BTX 0 0 0 1 1 1 4 1`    
+`G.BTX 0 0 0 1 1 1 4 1 8 1`
 
 1:  
 `L 0 7: G.BTN.V I 0`  
-`G.BTNV 1`
+`G.BTN.V G.BTNI 1`
 
 We defined 8 buttons and assigned them to script 1. The script will set the value for each button to 0 (so that it's "off") and then set it to 1 for the last pressed button. Not too bad, but instead we could simply do:
 
