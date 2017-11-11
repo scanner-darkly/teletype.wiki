@@ -14,7 +14,7 @@ Grid studies:
 [[STARTING SIMPLE]]  
 [[TRIGGER SEQUENCER]]  
 [[GROUPS]]  
-[[PAGES]]
+[[PAGES]]  
 [[CODE EXCHANGE]]
 
 ***
