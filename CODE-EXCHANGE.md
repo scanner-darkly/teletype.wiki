@@ -1,27 +1,27 @@
 A collection of different grid scripts / scenes  
 (i'll expand this page eventually to link to the actual scripts and video demos):
   
-pong  
+**pong**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/37  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/46  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/63
   
-pattern canvas / music box  
+**pattern canvas / music box**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/86  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/90  
   
-water circles  
+**water circles**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/92  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/96  
   
-simon  
+**simon**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/100  
   
-rain  
+**rain**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/176  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/186  
   
-mlr (no pattern recording)  
+**mlr (no pattern recording)**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/194  
 
 also check out https://github.com/monome-community/teletype-codex
