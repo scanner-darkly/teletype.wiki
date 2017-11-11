@@ -24,4 +24,5 @@ https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added
 **mlr (no pattern recording)**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/194  
 
+main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
 also check out https://github.com/monome-community/teletype-codex
