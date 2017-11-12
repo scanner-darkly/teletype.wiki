@@ -33,7 +33,7 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/10
 **daemon**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/19  
   
-**multihead sequencer**  
+**fugetta (multihead sequencer)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/33  
   
 main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
