@@ -17,12 +17,24 @@ https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added
 **simon**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/100  
   
-**rain**  
+**rain (meadowphysics emulator)**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/176  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/186  
   
 **mlr (no pattern recording)**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/194  
-
+  
+**rené emulator**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/4  
+  
+**earthsea emulator**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/10  
+  
+**daemon**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/19  
+  
+**multihead sequencer**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/33  
+  
 main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
 also check out https://github.com/monome-community/teletype-codex
