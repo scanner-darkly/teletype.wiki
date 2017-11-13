@@ -36,5 +36,8 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/19
 **fugetta (multihead sequencer)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/33  
   
+**st8p**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/36  
+  
 main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
 also check out https://github.com/monome-community/teletype-codex
