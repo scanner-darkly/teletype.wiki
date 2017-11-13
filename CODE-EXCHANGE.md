@@ -30,7 +30,7 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/4
 **earthsea emulator**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/10  
   
-**daemon**  
+**daemon for just type**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/19  
   
 **fugetta (multihead sequencer)**  
