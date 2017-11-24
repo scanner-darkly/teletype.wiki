@@ -6,9 +6,11 @@ Defining a control enables it. Disabling a control will hide it. Disabling a gro
 
 `x` and `y` specify the top left corner, `x` is the horizontal coordinate between `0` (left) and `15` (right),`y` is the vertical coordinate between `0` (top) and `15` (bottom). `w` and `h` are width and height. `level` is the brightness level between `0` (completely dark) and `15` (the brightest). There are two special brightness levels: `-1` (dim) and `-2` (brighten). Level -3 clears (makes it transparent again).
 
-A control can only belong to one group at a time. Operators that don't take groups as a parameter will use the currently selected group which is set with `G.GRP`. There are 8 groups available (ids: `0` to `7`).
+A control can only belong to one group at a time. Operators that don't take groups as a parameter will use the currently selected group which is set with `G.GRP`. There are 64 groups available (ids: `0` to `63`).
 
 For script parameter possible values can be `1-10`, where `9` is Metro and `10` is Init. Same script can be shared by multiple controls, in which case take advantage of the ops that give you the value or the id of the last control pressed.
+
+Also see [[STARTING SIMPLE]]
 
 ***
 
@@ -26,15 +28,18 @@ set dim level `0..14` (higher values dim more). to remove set to `0`
 `G.ROTATE 1/0`  
 rotate grid `180` degrees
 
+`G.KEY x y action`
+emulate grid key press (set action to `1` for press, `0` for release)
+
 ***
 
 ### GROUPS
 
-`G.GRP id`  
-set the current group
+`G.GRP` `G.GRP id`    
+get or set the current group
 
-`G.GRP.EN id 1/0`  
-enable/disable a group
+`G.GRP.EN id` `G.GRP.EN id 1/0`  
+check if a group is enabled or enable/disable a group
 
 `G.GRP.RST id`  
 reset all controls within a group to defaults
@@ -42,8 +47,8 @@ reset all controls within a group to defaults
 `G.GRP.SW id`  
 switch a group (enable specified group, disable all others)
 
-`G.GRP.SC id script`  
-assign a script to a group
+`G.GRP.SC id` `G.GRP.SC id script`  
+get assigned script or assign a script to a group
 
 `G.GRPI`  
 get the last group that received input
@@ -56,14 +61,17 @@ _to dim set level to -1_
 _to brighten set level to -2_  
 _to clear set level to -3_  
 
-`G.LED x y level`  
-set LED to level
+`G.LED x y` `G.LED x y level`  
+get LED level or set LED to level
 
 `G.LED.C x y`  
 clear LED (same as using `G.LED` with level `-3`)
 
 `G.REC x y w h fill border`  
 draw a rectangle (use width or height of `1` for lines)
+
+`G.RCT x1 y1 x2 y2 fill border`  
+draw a rectangle using start/end coordinates
 
 ***
 
@@ -73,36 +81,58 @@ draw a rectangle (use width or height of `1` for lines)
 initialize a button in the current group and assign a script (`0` for no script)  
 set `latch` to `0` for momentary, any other value for latching
 
+`G.GBT group id x y w h latch level script`  
+same as above but with group specified
+
 `G.BTX id x y w h latch level script columns rows`  
 create a block of buttons with the specified number of columns and rows  
 ids are incremented sequentially
 
-`G.BTN.EN id 1/0`  
-enable/disable
+`G.GBX group id x y w h latch level script columns rows`  
+same as above but with group specified
 
-`G.BTN.V id value`  
+`G.BTN.EN id` `G.BTN.EN id 1/0`  
+check if a button is enabled or enable/disable a button
+
+`G.BTN.X id` `G.BTN.X id x`  
+get or set x coordinate
+
+`G.BTN.Y id` `G.BTN.Y id y`  
+get or set y coordinate
+
+`G.BTN.V id` `G.BTN.V id value`  
 get or set value. `1` means the button is pressed, `0` not pressed
 
-`G.BTN.L id level`  
-set level
+`G.BTN.L id` `G.BTN.L id level`  
+get or set brightness level
 
 `G.BTNI`  
 get id of the last pressed
 
-`G.BTNV`  
-get value of the last pressed
+`G.BTNX` `G.BTNX x`  
+get or set x coordinate of the last pressed
 
-`G.BTNL level`  
-set level of the last pressed
+`G.BTNY` `G.BTNY y`  
+get or set x coordinate of the last pressed
+
+`G.BTNV` `G.BTNV value`  
+get or set value of the last pressed
+
+`G.BTNL` `G.BTNL level`  
+get or set brightness level of the last pressed
 
 `G.BTN.SW id`  
 set value for specified button to `1`, set it to `0` for all others within the same group
+
+`G.BTN.PR id action`  
+emulate button press. set `action` to 1 for press, 0 for release  
+(`action` is ignored for latching buttons)
 
 `G.GBTN.V group value`  
 set value for all buttons in the group
 
 `G.GBTN.L group odd_level even_level`  
-set level for all buttons in the group
+set brightness level for all buttons in the group
 
 ***
 
@@ -112,33 +142,54 @@ set level for all buttons in the group
 initialize fader in the current group and assign a script (`0` for no script)  
 set dir to `0` for horizontal, `1` for vertical
 
+`G.GFD group id x y w h dir level script`  
+same as above but with group specified
+
 `G.FDX id x y w h dir level script columns rows`  
 create a block of faders with the specified number of columns and rows  
 ids are incremented sequentially
 
-`G.FDR.EN id 1/0`  
-enable/disable
+`G.GFX group id x y w h dir level script columns rows`  
+same as above but with group specified
 
-`G.FDR.V id value`  
+`G.FDR.EN id` `G.FDR.EN id 1/0`  
+check if a fader is enabled or enable/disable a fader
+
+`G.FDR.X id` `G.FDR.X id x`  
+get/set x coordinate
+
+`G.FDR.Y id` `G.FDR.Y id y`  
+get/set y coordinate
+
+`G.FDR.V id` `G.FDR.V id value`  
 get/set value scaled to fader min max (set range with `G.GFDR.RN`)
 
-`G.FDR.N id value`  
+`G.FDR.N id` `G.FDR.N id value`  
 get/set value in grid units
 
-`G.FDR.L id level`  
-set background level
+`G.FDR.L id` `G.FDR.L id level`  
+get or set brightness level
 
 `G.FDRI`  
-get id of last pressed
+get id of the last pressed
 
-`G.FDRV`  
-get value of last pressed scaled to fader min max
+`G.FDRX` `G.FDRX x`  
+get or set x coordinate of the last pressed
 
-`G.FDRN`  
-get value of last pressed
+`G.FDRY` `G.FDRY y`  
+get or set y coordinate of the last pressed
 
-`G.FDRL level`  
-set level of last pressed
+`G.FDRV` `G.FDRV value`  
+get or set value of the last pressed scaled to fader min max
+
+`G.FDRN` `G.FDRN value`  
+get or set value of the last pressed
+
+`G.FDRL` `G.FDRL level`  
+get or set brightness level of the last pressed
+
+`G.FDR.PR id value`  
+emulate fader press
 
 `G.GFDR.V group value`  
 set value for all faders in group
@@ -147,7 +198,7 @@ set value for all faders in group
 set value for all faders in group
 
 `G.GFDR.L group odd_level even_level`  
-set level for all faders in group
+set brightness level for all faders in group
 
 `G.GFDR.RN group min max`  
 set range for fader values (by default `0..16383`)  
