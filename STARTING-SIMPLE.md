@@ -6,12 +6,16 @@ But first let's review the conventions behind grid ops that should make it easie
 To define a control you use the main ops `G.BTN`, `G.FDR`  
 To define multiple controls replace the last letter with X: `G.BTX`, `G.FDX`
 
-When defining controls the first 5 parameters are always the same: `id, coordinates, width, height`. For buttons this is followed by `latching/level/script`, for faders - `direction/level/script`. When creating multiple controls the last 2 parameters are the number of columns and the number of rows.
+When defining controls the first 5 parameters are always the same: `id, coordinates, width, height`. For buttons this is followed by `latching/level/script`, for faders - `direction/level/script`. When creating multiple controls the last 2 parameters are the number of columns and the number of rows.  
+  
+Controls are created in the current group (set with `G.GRP`). To specify a different group use group versions of the 4 above ops - `G.GBT`, `G.GFD`, `G.GBX`, `G.GFX` and add the desired group as the first parameter.
   
 All controls share some common properties, referenced by adding a `.` and:  
 `EN`: `G.BTN.EN`, `G.FDR.EN` - **en**ables or disables a control  
 `V`: `G.BTN.V`, `G.FDR.V` - **v**alue, simply 1/0 for buttons, range value for faders  
 `L`: `G.BTN.L`, `G.FDR.L` - background brightness **l**evel  
+`X`: `G.BTN.X`, `G.FDR.X` - **x** coordinate  
+`Y`: `G.BTN.Y`, `G.FDR.Y` - **y** coordinate  
 
 Group ops `G.GBTN.#` and `G.GFDR.#` allow you to get/set properties for a group of controls. To get/set properties for individual controls you normally specify the control id as the first parameter: `G.FDR.V 5` will return the value of fader 5. Quite often the actual id is not important, you just need to get or set a property on the last control pressed. As these are likely the ops to be used most often they are offered as shortcuts without a `.`: `G.BTNV` returns the state of the last button pressed, `G.FDRL` will set the background level of the last fader pressed etc etc.
   
