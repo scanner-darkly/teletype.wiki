@@ -39,5 +39,8 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/33
 **st8p**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/36  
   
+**16 patterns for er-301**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/65  
+  
 main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
 also check out https://github.com/monome-community/teletype-codex
