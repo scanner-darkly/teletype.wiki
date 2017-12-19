@@ -4,8 +4,8 @@ Since everything is scriptable, many different user interfaces are possible, adj
 
 **Important warning**: teletype is not able to provide sufficient power (even to smaller grids), so if you want to use this functionality you **must** use a [monome switch](http://monome.org/docs/modular/switch/) or some other way to power your grid externally (such as ext5v or the [offworld USB power](https://llllllll.co/t/offworld-2-usb-power-utility)).
 
-The latest beta and discussion is here: https://llllllll.co/t/grid-integration-with-teletype-2-1-based-beta-oct-13/9216  
-Grid code exchange thread is here: https://llllllll.co/t/teletype-grid-code-exchange/10084
+[The latest beta and discussion](https://llllllll.co/t/grid-integration-with-teletype-2-1-based-beta-oct-13/9216)  
+[Grid code exchange thread](https://llllllll.co/t/teletype-grid-code-exchange/10084)
 
 ***
 
