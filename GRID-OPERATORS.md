@@ -28,7 +28,7 @@ set dim level `0..14` (higher values dim more). to remove set to `0`
 `G.ROTATE 1/0`  
 rotate grid `180` degrees
 
-`G.KEY x y action`
+`G.KEY x y action`  
 emulate grid key press (set action to `1` for press, `0` for release)
 
 ***
