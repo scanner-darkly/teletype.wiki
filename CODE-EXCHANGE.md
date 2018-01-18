@@ -42,5 +42,12 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/36
 **16 patterns for er-301**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/65  
   
+**earthsea style polyphonic control**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/79  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/82  
+  
+**4-track, 16-step trigger/CV sequencer with skippable steps and the ability to set start and stop points**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/87  
+  
 main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
 also check out https://github.com/monome-community/teletype-codex
