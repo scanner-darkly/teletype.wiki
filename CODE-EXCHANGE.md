@@ -46,7 +46,8 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/65
 https://llllllll.co/t/teletype-grid-code-exchange/10084/79  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/82  
   
-**4-track, 16-step trigger/CV sequencer with skippable steps and the ability to set start and stop points**  
+**4-track, 16-step trigger/CV sequencer with skippable steps  
+and the ability to set start and stop points**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/87  
   
 **rhythmicon emulation**  
