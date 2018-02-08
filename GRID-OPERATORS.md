@@ -138,10 +138,19 @@ set brightness level for all buttons in the group
 
 ### FADERS
 
-`G.FDR id x y w h dir level script`  
+`G.FDR id x y w h type level script`  
 initialize fader in the current group and assign a script (`0` for no script)  
-set dir to `0` for horizontal, `1` for vertical
-
+`type` selects fader type:  
+0 - coarse, horizontal bar  
+1 - coarse, vertical bar  
+2 - coarse, horizontal dot  
+3 - coarse, vertical dot  
+4 - fine, horizontal bar  
+5 - fine, vertical bar  
+6 - fine, horizontal dot  
+7 - fine, vertical dot  
+`level` is brightness level for coarse faders, max value level for fine faders  
+  
 `G.GFD group id x y w h dir level script`  
 same as above but with group specified
 
@@ -168,7 +177,7 @@ get/set value scaled to fader min max (set range with `G.GFDR.RN`)
 get/set value in grid units
 
 `G.FDR.L id` `G.FDR.L id level`  
-get or set brightness level
+get or set level (brightness level for coarse faders, max value level for fine faders)
 
 `G.FDRI`  
 get id of the last pressed
@@ -186,7 +195,7 @@ get or set value of the last pressed scaled to fader min max
 get or set value of the last pressed
 
 `G.FDRL` `G.FDRL level`  
-get or set brightness level of the last pressed
+get or set level of the last pressed
 
 `G.FDR.PR id value`  
 emulate fader press
@@ -198,7 +207,7 @@ set value for all faders in group
 set value for all faders in group
 
 `G.GFDR.L group odd_level even_level`  
-set brightness level for all faders in group
+set level for all faders in group
 
 `G.GFDR.RN group min max`  
 set range for fader values (by default `0..16383`)  
