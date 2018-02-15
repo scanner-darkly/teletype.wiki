@@ -56,5 +56,8 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/89
 **pressin' pals (pressure points emulation)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/90  
   
+**daemon rhythmicon**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/102
+  
 main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
 also check out https://github.com/monome-community/teletype-codex
