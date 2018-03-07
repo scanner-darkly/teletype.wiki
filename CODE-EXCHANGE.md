@@ -62,7 +62,7 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/102
 **alter boyy** (trigger sequencer with 2 backup sequences per row)  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/111  
   
-**friends with alter boyy** (note version of the above for just friends)
+**friends with alter boyy** (note version of the above for just friends)  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/114  
   
 main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
