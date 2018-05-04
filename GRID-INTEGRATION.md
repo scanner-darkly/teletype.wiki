@@ -1,3 +1,7 @@
+**EXTREMELY IMPORTANT**  
+  
+**do not connect your grid directly to teletype!!! doing so might result in damage to your teletype and/or grid! grid MUST be powered externally!!!**  
+  
 With grid/teletype integration you can use grid to visualize, control and execute teletype scripts. It's not a fixed UI with predefined functions, instead you can define your own UI using scripts. Special grid operators are provided for creating typical controls such as faders and buttons.
 
 Since everything is scriptable, many different user interfaces are possible, adjusted for each scene's specific needs. Make your own sequencers. Switch between different pages with the param knob, or monome walk. You could even create a UI that reacts to changes in the patch as it unfolds - how about controlling brightness with an LFO?
