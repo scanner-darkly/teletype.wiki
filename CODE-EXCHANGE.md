@@ -1,3 +1,7 @@
+**EXTREMELY IMPORTANT**  
+  
+**do not connect your grid directly to teletype!!! doing so might result in damage to your teletype and/or grid! grid MUST be powered externally!!!**  
+  
 A collection of different grid scripts / scenes  
 (i'll expand this page eventually to link to the actual scripts and video demos):
   
