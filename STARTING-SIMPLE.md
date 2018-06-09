@@ -6,7 +6,7 @@ But first let's review the conventions behind grid ops that should make it easie
 To define a control you use the main ops `G.BTN`, `G.FDR`  
 To define multiple controls replace the last letter with X: `G.BTX`, `G.FDX`
 
-When defining controls the first 5 parameters are always the same: `id, coordinates, width, height`. For buttons this is followed by `latching/level/script`, for faders - `direction/level/script`. When creating multiple controls the last 2 parameters are the number of columns and the number of rows.  
+When defining controls the first 4 parameters are always the same: `id, coordinates, width, height`. For buttons this is followed by `latching/level/script`, for faders - `direction/level/script`. When creating multiple controls the last 2 parameters are the number of columns and the number of rows.  
   
 Controls are created in the current group (set with `G.GRP`). To specify a different group use group versions of the 4 above ops - `G.GBT`, `G.GFD`, `G.GBX`, `G.GFX` and add the desired group as the first parameter.
   
