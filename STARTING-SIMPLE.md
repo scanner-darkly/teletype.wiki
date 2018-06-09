@@ -28,7 +28,7 @@ It can be useful to have some visual feedback about what's going on with your sc
 `I:`  
 `G.BTX 1 0 0 4 4 0 0 0 4 2`  
 
-As a reminder, the first 5 parameters are id, coordinates, width, height. These are buttons, so next is latching/level/script: 0 for momentary, 0 for level, 0 for script (no script assigned), 4 buttons in 2 rows.
+As a reminder, the first 4 parameters are id, coordinates, width, height. These are buttons, so next is latching/level/script: 0 for momentary, 0 for level, 0 for script (no script assigned), 4 buttons in 2 rows.
 
 Now add 2 lines to each of the trigger scripts 1-8 as follows:
 
