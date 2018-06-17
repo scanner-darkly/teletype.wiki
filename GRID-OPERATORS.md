@@ -35,6 +35,8 @@ emulate grid key press (set action to `1` for press, `0` for release)
 
 ### GROUPS
 
+there are also button and fader specific group ops - see BUTTONS/FADERS sections below
+
 `G.GRP` `G.GRP id`    
 get or set the current group
 
@@ -129,10 +131,34 @@ emulate button press. set `action` to 1 for press, 0 for release
 (`action` is ignored for latching buttons)
 
 `G.GBTN.V group value`  
-set value for all buttons in the group
+set value for all buttons in a group
 
 `G.GBTN.L group odd_level even_level`  
-set brightness level for all buttons in the group
+set brightness level for all buttons in a group
+
+`G.GBTN.C group`  
+get the count of all currently pressed buttons in a group
+
+`G.GBTN.I group index`  
+get the id of a currently pressed button by index (index is 0-based)
+
+`G.GBTN.W group`  
+get the width of a block represented by currently pressed buttons in a group
+
+`G.GBTN.H group`  
+get the height of a block represented by currently pressed buttons in a group
+
+`G.GBTN.X1 group`  
+get x coordinate for the leftmost pressed button in a group
+
+`G.GBTN.X2 group`  
+get x coordinate for the rightmost pressed button in a group
+
+`G.GBTN.Y1 group`  
+get y coordinate for the highest pressed button in a group
+
+`G.GBTN.Y2 group`  
+get y coordinate for the lowest pressed button in a group
 
 ***
 
