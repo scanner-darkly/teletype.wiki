@@ -177,14 +177,14 @@ initialize fader in the current group and assign a script (`0` for no script)
 7 - fine, vertical dot  
 `level` is brightness level for coarse faders, max value level for fine faders  
   
-`G.GFD group id x y w h dir level script`  
+`G.GFD group id x y w h type level script`  
 same as above but with group specified
 
-`G.FDX id x y w h dir level script columns rows`  
+`G.FDX id x y w h type level script columns rows`  
 create a block of faders with the specified number of columns and rows  
 ids are incremented sequentially
 
-`G.GFX group id x y w h dir level script columns rows`  
+`G.GFX group id x y w h type level script columns rows`  
 same as above but with group specified
 
 `G.FDR.EN id` `G.FDR.EN id 1/0`  
