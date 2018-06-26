@@ -13,4 +13,8 @@ The Grid Visualizer is available in the Live screen. To turn it on press `Alt-G`
 `Alt-PrtSc` insert the current x/y/width/height (useful for creating controls)  
     
 When in full view mode you don't need to press `Alt`.  
-Pressing `Alt-Space` (or just `Space` in full view) will emulate a button press on the currently selected cell. If a block bigger than 1x1 is selected it will emulate a press and hold.
+Pressing `Alt-Space` (or just `Space` in full view) will emulate a button press on the currently selected cell. If a block bigger than 1x1 is selected it will emulate a press and hold.  
+  
+## Video demo
+
+https://youtu.be/z3T5aku73pM
