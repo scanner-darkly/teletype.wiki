@@ -17,4 +17,5 @@ Pressing `Alt-Space` (or just `Space` in full view) will emulate a button press 
   
 ## Video demo
 
-https://youtu.be/z3T5aku73pM
+https://youtu.be/z3T5aku73pM  
+(please note that the video still shows the old `Ctrl` shortcuts - `Alt` is now used instead)
