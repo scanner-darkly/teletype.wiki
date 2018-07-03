@@ -22,7 +22,11 @@ Grid studies:
 [[PAGES]]  
 [[CODE EXCHANGE]]
 
+[[GRID CONTROL MODE]]  
+[[GRID VISUALIZER]]  
+  
 ***
 
 Complete grid op reference:  
 [[GRID OPERATORS]]
+  
