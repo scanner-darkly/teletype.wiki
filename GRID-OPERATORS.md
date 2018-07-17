@@ -53,7 +53,7 @@ switch a group (enable specified group, disable all others)
 get assigned script or assign a script to a group
 
 `G.GRPI`  
-get the last group that received input
+get id of the last group that received input
 
 ***
 
@@ -115,7 +115,7 @@ get id of the last pressed
 get or set x coordinate of the last pressed
 
 `G.BTNY` `G.BTNY y`  
-get or set x coordinate of the last pressed
+get or set y coordinate of the last pressed
 
 `G.BTNV` `G.BTNV value`  
 get or set value of the last pressed
