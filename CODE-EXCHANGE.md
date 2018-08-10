@@ -1,9 +1,8 @@
-**EXTREMELY IMPORTANT**  
+a collection of grid teletype scenes - big thanks to everybody who contributed!  
   
-**do not connect your grid directly to teletype!!! doing so might result in damage to your teletype and/or grid! grid MUST be powered externally!!!**  
-  
-A collection of different grid scripts / scenes  
-(i'll expand this page eventually to link to the actual scripts and video demos):
+main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
+er-301 controller thread: https://forum.orthogonaldevices.com/t/grid-ops-base-controller-for-er-301/1907  
+also check out https://github.com/monome-community/teletype-codex
   
 **pong**  
 https://llllllll.co/t/teletype-grid-ops-integration-beta-oct-29-visualizer-added/9216/37  
@@ -72,5 +71,28 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/114
 **wanfeng**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/132  
   
-main discussion thread: https://llllllll.co/t/teletype-grid-code-exchange  
-also check out https://github.com/monome-community/teletype-codex
+**altered beast** (7-row gate gate sequencer with bonus melody track)  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/127  
+  
+**isomorphic keyboard**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/137  
+  
+**pillar (turtle note sequencer and 2x euclidian trigger seq)**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/147  
+  
+**pachinko**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/149  
+  
+**euclidgrid**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/151  
+
+**euclidgrid with rotation buttons**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/156  
+  
+## ER-301 controller scenes
+
+**er-301 base controller**  
+https://forum.orthogonaldevices.com/t/grid-ops-base-controller-for-er-301/1907  
+  
+**generic er-301 interface**  
+https://forum.orthogonaldevices.com/t/grid-ops-base-controller-for-er-301/1907/7
