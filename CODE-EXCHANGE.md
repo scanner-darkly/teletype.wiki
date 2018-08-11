@@ -89,6 +89,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/151
 **euclidgrid with rotation buttons**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/156  
   
+**morphing faders**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/167  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
