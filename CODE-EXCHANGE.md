@@ -95,6 +95,10 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/167
 **fugetta with transposition (for just friends)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/178  
   
+**earthsea emulation**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/79  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/82  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
