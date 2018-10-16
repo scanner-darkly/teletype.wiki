@@ -99,6 +99,12 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/178
 https://llllllll.co/t/teletype-grid-code-exchange/10084/79  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/82  
   
+**kria remote**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/185  
+  
+**w/ grid control**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/194  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
