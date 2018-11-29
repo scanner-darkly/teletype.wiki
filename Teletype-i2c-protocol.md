@@ -25,7 +25,7 @@ The following lists some commonly used commands - it wouldn't be practical to li
 ### ER-301  
 Device address: `0x31..0x33` (up to 3 devices)  
    
-| command | binary format | parameters |
+| command | i2c_packet | parameters |
 | --- | ------------ | --- |
 | set CV | `0x11 I H L` | `I` - output (0..99), `H`/`L` - value as signed int, high/low byte |
 | set CV slew | `0x12 I H L` | `I` - output (0..99), `H`/`L` - slew value in ms as signed int, high/low byte |
@@ -34,7 +34,7 @@ Device address: `0x31..0x33` (up to 3 devices)
 ### Telexo  
 Device address: `0x60..0x67` (up to 8 devices)  
    
-| command | binary format | parameters |
+| command | i2c_packet | parameters |
 | --- | ------------- | --- |
 | set CV | `0x11 I H L` | `I` - output (0..3), `H`/`L` - value as signed int, high/low byte |
 | set CV slew | `0x12 I H L` | `I` - output (0..3), `H`/`L` - slew value in ms as signed int, high/low byte |
@@ -47,7 +47,7 @@ Device address: `0x60..0x67` (up to 8 devices)
 ### Just Friends  
 Device address: `0x70`  
    
-| command | binary format | parameters |
+| command | i2c_packet | parameters |
 | --- | -------------- | --- |
 | play note | `0x8 I PH PL VH VL` | `I` - output (1..6, 0 for all), `PH`/`PL` - pitch, high/low byte, `VH`/`VL` - volume, high/low byte |
 | set gate | `0x1 I S` | `I` - output (1..6, 0 for all), `S` - state (0 - low, 1 - high) |
