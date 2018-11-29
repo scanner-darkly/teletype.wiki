@@ -18,17 +18,40 @@ Each command uses the following format:
 `[data bytes (optional)]`  
 > Additional parameters as unsigned byte array. Optional for those commands that don't require parameters. This is sent as a byte array, so parameters of any other data types should be converted by the leader and reassembled by the follower. Or if you need to pass a signed byte you can simply cast it before sending / after receiving.  
   
+For voltage parameters -16384..16384 numeric range will produce -10V..10V voltage range. Same applies to pitch parameters where voltage is assumed to be in 1V/Oct scale (so adding 1638 will produce a result an octave higher).  
+  
 The following lists some commonly used commands - it wouldn't be practical to list every single one as there are hundreds of them. For others please refer to [Teletype source code](https://github.com/monome/teletype/tree/master/src/ops).
   
 ### ER-301  
-Device address: `0x31 / 0x32 / 0x33`  
-    
+Device address: `0x31..0x33` (up to 3 devices)  
+   
 | command | format | parameters |
 | --- | --- | --- |
-| set CV | `0x11 I H L` | `I` - output (0..99), `H`/`L` - value as signed int, high/low byte (16384 will produce 10V) |
+| set CV | `0x11 I H L` | `I` - output (0..99), `H`/`L` - value as signed int, high/low byte |
 | set CV slew | `0x12 I H L` | `I` - output (0..99), `H`/`L` - slew value in ms as signed int, high/low byte |
 | set gate | `0x00 I S` | `I` - output (0..99), `S` - state (0 - low, 1 - high) |
     
+### Telexo  
+Device address: `0x60..0x67` (up to 8 devices)  
+   
+| command | format | parameters |
+| --- | --- | --- |
+| set CV | `0x11 I H L` | `I` - output (0..3), `H`/`L` - value as signed int, high/low byte |
+| set CV slew | `0x12 I H L` | `I` - output (0..3), `H`/`L` - slew value in ms as signed int, high/low byte |
+| set gate | `0x00 I S` | `I` - output (0..3), `S` - state (0 - low, 1 - high) |
+| set envelope mode | `0x60 I S` | `I` - output (0..3), `S` - mode (0 - disabled, 1 - enabled) |
+| set envelope | `0x6D I S` | `I` - output (0..3), `S` - envelope (0 - off, 1 - on) |
+| set osc pitch | `0x41 I H L` | `I` - output (0..3), `H`/`L` - pitch, high/low byte |
+| set osc waveform| `0x4A I H L` | `I` - output (0..3), `H`/`L` - waveform value (0..5000) high/low byte |
+    
+### Just Friends  
+Device address: `0x70`  
+   
+| command | format | parameters |
+| --- | --- | --- |
+| play note | `0x8 I PH PL VH VL` | `I` - output (1..6, 0 for all), `PH`/`PL` - pitch, high/low byte, `VH`/`VL` - volume, high/low byte |
+| set gate | `0x1 I S` | `I` - output (1..6, 0 for all), `S` - state (0 - low, 1 - high) |
+  
 ### List of supported devices:
 - Monome Teletype (leader)
 - Monome White Whale (follower, leader or follower with polyearthsea firmware)
