@@ -26,7 +26,7 @@ The following lists some commonly used commands - it wouldn't be practical to li
 Device address: `0x31..0x33` (up to 3 devices)  
    
 | command | format | parameters |
-| --- | --- | --- |
+| --- | ------------ | --- |
 | set CV | `0x11 I H L` | `I` - output (0..99), `H`/`L` - value as signed int, high/low byte |
 | set CV slew | `0x12 I H L` | `I` - output (0..99), `H`/`L` - slew value in ms as signed int, high/low byte |
 | set gate | `0x00 I S` | `I` - output (0..99), `S` - state (0 - low, 1 - high) |
@@ -35,7 +35,7 @@ Device address: `0x31..0x33` (up to 3 devices)
 Device address: `0x60..0x67` (up to 8 devices)  
    
 | command | format | parameters |
-| --- | --- | --- |
+| --- | ------------- | --- |
 | set CV | `0x11 I H L` | `I` - output (0..3), `H`/`L` - value as signed int, high/low byte |
 | set CV slew | `0x12 I H L` | `I` - output (0..3), `H`/`L` - slew value in ms as signed int, high/low byte |
 | set gate | `0x00 I S` | `I` - output (0..3), `S` - state (0 - low, 1 - high) |
@@ -48,7 +48,7 @@ Device address: `0x60..0x67` (up to 8 devices)
 Device address: `0x70`  
    
 | command | format | parameters |
-| --- | --- | --- |
+| --- | -------------- | --- |
 | play note | `0x8 I PH PL VH VL` | `I` - output (1..6, 0 for all), `PH`/`PL` - pitch, high/low byte, `VH`/`VL` - volume, high/low byte |
 | set gate | `0x1 I S` | `I` - output (1..6, 0 for all), `S` - state (0 - low, 1 - high) |
   
