@@ -1,6 +1,6 @@
-### Teletype i2c protocol
+### II protocol
 
-The Teletype i2c protocol was originally created for the purpose of Teletype controlling Monome trilogy modules via i2c. It was later expanded to support other i2c devices, both as followers and as leaders (see the complete list below). This document only describes the protocol itself and does not include information on the hardware setup.  
+The II protocol was originally created for the purpose of Teletype controlling Monome trilogy modules via i2c. It was later expanded to support other i2c devices, both as followers and as leaders (see the complete list below). This document only describes the protocol itself and does not include information on the hardware setup.  
   
 The protocol is very simple. Each device gets a unique i2c address. An i2c leader sends a command to a follower device. No acknowledgment is expected from a follower device other than what is part of the i2c protocol itself. A leader can also poll followers for data by issuing a poll request and waiting for the follower to respond.  
   
