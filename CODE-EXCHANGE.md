@@ -105,6 +105,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/185
 **w/ grid control**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/194  
   
+**game of life**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/233  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
