@@ -108,6 +108,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/194
 **game of life**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/233  
   
+**zularic emulatrix**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/243  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
