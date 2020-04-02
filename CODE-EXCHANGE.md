@@ -117,6 +117,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/253
 **rene rungler**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/258  
   
+**STTS (STS controller)**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/287  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
