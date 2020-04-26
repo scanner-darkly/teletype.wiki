@@ -119,6 +119,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/258
   
 **STTS (STS controller)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/287  
+
+**NR Grid Visualizer**
+https://llllllll.co/t/teletype-grid-code-exchange/10084/294
   
 ## ER-301 controller scenes
 
