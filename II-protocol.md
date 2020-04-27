@@ -54,10 +54,11 @@ Device address: `0x70`
   
 ### List of supported devices:
 - Monome Teletype (leader)
-- Monome White Whale (follower, leader or follower with polyearthsea firmware)
+- Monome White Whale (follower, leader or follower with polyearthsea or orca's heart firmware)
 - Monome Meadowphysics (same as white whale)
 - Monome Earthsea (same as white whale)
 - Monome Ansible (same as white whale)
+- Monome Crow (follower or leader)
 - Telexo (follower)
 - Telexi (follower)
 - Mannequins Just Friends (follower)
@@ -65,5 +66,10 @@ Device address: `0x70`
 - Orthogonal Devices ER-301 (follower)
 - SSSR Labs SM-010 (follower)
 - 16n Faderbank (follower or leader)
+- ADDAC 221 (follower)
+- Tesseract Modular Sweet Sixteen (follower or leader)
+- CalSynth 16n Faderbank (follower or leader)
+- Michigan Synth Works F8R (follower or leader)
+- Expert Sleepers Disting EX (follower)
   
 Discussion thread on lines forum: https://llllllll.co/t/teletype-i2c-protocol/13642  
