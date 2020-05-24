@@ -92,6 +92,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/156
 **morphing faders**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/167  
   
+**morphing faders with txi control and recorder**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/317  
+  
 **fugetta with transposition (for just friends)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/178  
   
