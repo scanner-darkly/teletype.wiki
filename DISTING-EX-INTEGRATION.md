@@ -152,22 +152,28 @@ send Continue message
 ### Note ops
 please note that chord/arpeggio functionality is only available for `EX.NOTE`/`EX.N` ops!
 
-**`EX.VOX EX.V voice pitch velocity`**  
+**`EX.VOX voice pitch velocity`**  
+**`EX.V voice pitch velocity`**  
 send a note to specified voice with specified pitch and velocity (using teletype values)
 
-**`EX.VOX.P EX.VP voice pitch`**  
+**`EX.VOX.P voice pitch`**  
+**`EX.VP voice pitch`**  
 set pitch for specified voice without retriggering
 
-**`EX.VOX.O EX.VO voice`**  
+**`EX.VOX.O voice`**  
+**`EX.VO voice`**  
 send a note off to specified voice
 
-**`EX.NOTE EX.N pitch velocity`**  
+**`EX.NOTE pitch velocity`**  
+**`EX.N pitch velocity`**  
 send note on with specified pitch and velocity (voice allocated by the disting)
 
-**`EX.NOTE.O EX.NO pitch`**  
+**`EX.NOTE.O pitch`**  
+**`EX.NO pitch`**  
 send note off for specified pitch (voice allocated by the disting)
 
-**`EX.ALLOFF EX.AO`**  
+**`EX.ALLOFF`**  
+**`EX.AO`**  
 all notes off
 
 **`EX.T voice`**  
