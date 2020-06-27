@@ -20,7 +20,7 @@ Each command uses the following format:
   
 For voltage parameters -16384..16384 numeric range will produce -10V..10V voltage range. Same applies to pitch parameters where voltage is assumed to be in 1V/Oct scale (so adding 1638 will produce a result an octave higher).  
   
-The following lists some commonly used commands - it wouldn't be practical to list every single one as there are hundreds of them. For others please refer to [Teletype source code](https://github.com/monome/teletype/tree/master/src/ops).
+The following lists some commonly used commands - it wouldn't be practical to list every single one as there are hundreds of them. For Disting Ex you can see the complete list [here](https://github.com/scanner-darkly/teletype/wiki/DISTING-EX-I2C-SPECIFICATION). For others please refer to [Teletype source code](https://github.com/monome/teletype/tree/master/src/ops). 
   
 ### ER-301  
 Device address: `0x31..0x33` (up to 3 devices)  
