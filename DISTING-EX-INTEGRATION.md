@@ -1,5 +1,5 @@
 in order to control disting ex from teletype you will need to do the following:
-- update firmware for both (link TBA)
+- update firmware for both (find them [here](https://llllllll.co/t/teletype-disting-ex-integration/33929))
 - connect i2c ports (refer to the [i2c guide](https://llllllll.co/t/a-users-guide-to-i2c/19219))
 - typically you would want to disable i2c pullups on the disting but if it's not working try enabling them
 - set the i2c address on the disting to 65 (if you have multiple distings set them to 65, 66, 67 and 68) (check the [manual](https://www.expert-sleepers.co.uk/distingEXfirmwareupdates.html)) 
