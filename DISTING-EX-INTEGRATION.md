@@ -15,6 +15,13 @@ get currently selected unit
 **`EX unit`**  
 select current unit (1-4)
 
+**`EX1:`**  
+**`EX2:`**  
+**`EX3:`**  
+**`EX4:`**  
+any EX ops placed after these modifiers will use the unit in the modifier instead of the unit selected with `EX` -  
+good for sending messages to a different unit without having to switch and then switch back
+
 ### Presets and Algorithms
 
 **`EX.PRESET`**  
