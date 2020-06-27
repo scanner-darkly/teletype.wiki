@@ -5,6 +5,8 @@ in order to control disting ex from teletype you will need to do the following:
 - set the i2c address on the disting to 65 (if you have multiple distings set them to 65, 66, 67 and 68) (check the [manual](https://www.expert-sleepers.co.uk/distingEXfirmwareupdates.html)) 
 - test by executing `EX.ALG` on teletype - you should get the current algorithm number.
 
+for developers: [[DISTING-EX-I2C-SPECIFICATION]]
+
 ### General ops
 
 **`EX`**  
