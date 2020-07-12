@@ -9,19 +9,19 @@ Grid Control Mode has pages that correspond to Teletype views - Live with variab
 The top 2 rows is where you select a page. These 2 rows stay the same on all pages with the exception of Tracker. Script and Live pages also share other common controls:  
   
   
-![live/script screens shared layput](https://github.com/scanner-darkly/teletype_lib/blob/master/gridcontrol/grid_control1.jpg) 
+![live/script screens shared layput](https://github.com/scanner-darkly/teletype_lib/blob/main/gridcontrol/grid_control1.jpg) 
   
 The bottom row allows you to manually trigger scripts (you can do this even if a script is muted). The row above toggles script mutes. You can also trigger Metro and Init scripts, mute Metro and kill delays and slews.  
   
 The rest of the controls depends on the page selected.  
   
 ## Script Pages 
-![script pages](https://github.com/scanner-darkly/teletype_lib/blob/master/gridcontrol/grid_control2.jpg) 
+![script pages](https://github.com/scanner-darkly/teletype_lib/blob/main/gridcontrol/grid_control2.jpg) 
   
 When you select one of the script pages you will see the screen above. Here you can toggle comments on individual lines. You can also enable or disable all lines at once.  
   
 # Live Page with Variables
-![live page with variables](https://github.com/scanner-darkly/teletype_lib/blob/master/gridcontrol/grid_control3.jpg) 
+![live page with variables](https://github.com/scanner-darkly/teletype_lib/blob/main/gridcontrol/grid_control3.jpg) 
   
 Live page with Variables allows you to monitor and edit variables. This could be used for debugging purposes or controlling a scene via variables (for instance, you could use a variable for sequencer position - editing this variable will give you the ability to jump to different positions). To edit a variable press on the corresponding button and hold it. While holding, if you press the button directly to the left it will decrement the value by 1. Pressing the button on the right will increment by 1. You can also increment/decrement by 10 by pressing buttons that are two to the left / two to the right.  
   
@@ -30,17 +30,17 @@ The value is also shown on the bottom row (if it's within 0..16 range, or 0..8 o
 This Live page also allows you to scroll through the live command history and execute commands. This is a good way to have some extra commands available, just remember to enter them while you still have the keyboard plugged in.  
   
 # Live Grid page
-![live page with grid visualizer](https://github.com/scanner-darkly/teletype_lib/blob/master/gridcontrol/grid_control4.jpg) 
+![live page with grid visualizer](https://github.com/scanner-darkly/teletype_lib/blob/main/gridcontrol/grid_control4.jpg) 
   
 Live page with Grid Visualizer has grid specific controls. You can select the upper/lower grid page, change grid rotation and toggle the grid control view.  
   
 # Presets page 
-![preset page](https://github.com/scanner-darkly/teletype_lib/blob/master/gridcontrol/grid_control5.jpg) 
+![preset page](https://github.com/scanner-darkly/teletype_lib/blob/main/gridcontrol/grid_control5.jpg) 
   
 Presets page keeps the top 2 rows but uses the rest of space to display the 32 available presets. Press on one of the preset buttons to select a preset - this will not load it but simply select it for loading/saving. You can scroll through a preset description with the buttons on the right. The remaining two buttons will load or save the currently selected preset. When you save it will display `WRITE` on the Teletype screen - press it again to confirm save (or press elsewhere if you want to exit without saving). Once you load or save a preset it will go back to whatever page you were on before switching to Presets.  
   
 # Tracker page 
-![tracker page](https://github.com/scanner-darkly/teletype_lib/blob/master/gridcontrol/grid_control6.jpg) 
+![tracker page](https://github.com/scanner-darkly/teletype_lib/blob/main/gridcontrol/grid_control6.jpg) 
   
 Finally, the Tracker page utilizes the full 8x8 block. To exit, press the Tracker page button again, and it will go back to the previous page.  
   
