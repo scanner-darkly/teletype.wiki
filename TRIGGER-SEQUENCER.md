@@ -85,6 +85,6 @@ You do need to add scripts to store your sequences if you have a more complex sc
 Another improvement that could be made is having a different background level for different sections. This is what groups allow us to do.
 
 _see the trigger sequencer in action: https://www.instagram.com/p/BXCbE1sgS-D_  
-_download the complete scene: [grid sequencer](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/grid_sequencer.txt) | [trigger sequencer](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/trigger_sequencer.txt)_
+_download the complete scene: [grid sequencer](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/main/grid/grid_sequencer.txt) | [trigger sequencer](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/main/grid/trigger_sequencer.txt)_
 
 **next: [[GROUPS]]**
