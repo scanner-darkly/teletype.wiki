@@ -55,7 +55,7 @@ M:
 
 Now when a button is pressed the corresponding script will execute. This scene can be further expanded by having each button's brightness level correspond to a value of some variable.
 
-[download the scene](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/trigger_visualizer.txt)
+[download the scene](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/main/grid/trigger_visualizer.txt)
 
 ### SIMPLE SEQUENCER
 
@@ -73,7 +73,7 @@ We create 1 row of 16 vertical faders, each 8 LEDs high.
 
 Script 1 increments the step (we store it in variable `A`), updates CV 1 with a note based on the value of the fader located on that step and sends a trigger to TR 1. The last line highlights the current step. Instead of using the fader value as a note number you could store notes in a pattern  bank and then do something like `CV 1 PN 0 G.FDR.N A`. Or change `CV 1 N` to `CV 1 V` and use it to modulate something.
 
-Trigger 1 serves as the clock input. If you want teletype to be the master clock update the Metro script to:
+Trigger 1 serves as the clock input. If you want teletype to be the main clock update the Metro script to:
 
 `M SCALE 0 16383 500 50 PARAM`  
 `SCRIPT 1`  
@@ -83,7 +83,7 @@ This makes the knob control the clock rate and then it calls script 1 to advance
 2:
 `A 15`  
 
-[download the scene](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/simple_sequencer.txt)
+[download the scene](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/main/grid/simple_sequencer.txt)
 
 ### LOFI OSCILLOSCOPE
 
@@ -100,7 +100,7 @@ M:
 
 We clear the whole column first and then draw a dot at `A,B` coordinates. The last line is your time resolution - it'll adjust the Metro rate based on the knob.
 
-[download the scene](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/master/grid/lofi_oscilloscope.txt)
+[download the scene](https://raw.githubusercontent.com/scanner-darkly/teletype_lib/main/grid/lofi_oscilloscope.txt)
 
 [video demo](https://www.instagram.com/p/BZ9dcUKAAw4)
 
