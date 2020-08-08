@@ -63,7 +63,14 @@ Augustus Loop, set pitch
  
 Augustus Loop, send clock  
 `<address> 0x4E`
+  
+Looper, clear target loop  
+`<address> 0x58`
 
+Looper, get current state  
+`<address> 0x59 <loop index>`  
+returns a byte. loop index is 0-based
+  
 --- 
 
 ### MIDI / Select Bus
