@@ -73,17 +73,40 @@ get max possible value for parameter
 ### Algorithm specific ops
 
 **`EX.REC value`**  
-WAV recorder only: non zero value will start recording, 0 will stop it
+WAV recorder: non zero value will start recording, 0 will stop it
 
 **`EX.PLAY value`**  
-WAV recorder only: non zero value will start playback, 0 will stop it
+WAV recorder: non zero value will start playback, 0 will stop it
 
 **`EX.AL.P pitch`**  
-Augustus Loop only: set pitch  
+Augustus Loop: set pitch  
 set the Pitch CV Input (parameter 32) to None for this to work
 
 **`EX.AL.CLK`**  
-August Loop only: send clock
+August Loop: send clock
+
+**`EX.LOOP loop`**  
+Looper: get current loop state  
+0 - initial state  
+1 - recording  
+3 - playback  
+4 - overdub  
+5 - paused / muted  
+
+**`EX.LOOP.REC loop`**  
+Looper: toggle recording
+
+**`EX.LOOP.PLAY loop`**  
+Looper: toggle playback
+
+**`EX.LOOP.CLR loop`**  
+Looper: clear loop
+
+**`EX.LOOP.REV loop`**  
+Looper: toggle reverse
+
+**`EX.LOOP.DOWN loop`**  
+Looper: toggle octave down
 
 ### MIDI ops
 require a MIDI breakout
