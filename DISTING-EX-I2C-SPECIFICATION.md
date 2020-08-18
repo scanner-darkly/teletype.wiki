@@ -71,6 +71,19 @@ Looper, get current state
 `<address> 0x59 <loop index>`  
 returns a byte. loop index is 0-based
   
+  
+the low nibble represents one of the following states:  
+0 - initial state  
+1 - recording  
+2 - recording extra material for crossfade  
+3 - playback  
+4 - overdub  
+5 - paused / muted  
+6 - fading out towards pause
+  
+bit 4 - reverse on/off  
+bit 5 - octave down on/off
+
 --- 
 
 ### MIDI / Select Bus
