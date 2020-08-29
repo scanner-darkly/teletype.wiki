@@ -85,28 +85,36 @@ set the Pitch CV Input (parameter 32) to None for this to work
 **`EX.AL.CLK`**  
 August Loop: send clock
 
-**`EX.LOOP loop`**  
+**`EX.LP loop`**  
 Looper: get current loop state  
 0 - initial state  
 1 - recording  
+2 - recording extra material for crossfade  
 3 - playback  
 4 - overdub  
 5 - paused / muted  
+6 - fading out towards pause  
 
-**`EX.LOOP.REC loop`**  
+**`EX.LP.REC loop`**  
 Looper: toggle recording
 
-**`EX.LOOP.PLAY loop`**  
+**`EX.LP.PLAY loop`**  
 Looper: toggle playback
 
-**`EX.LOOP.CLR loop`**  
+**`EX.LP.CLR loop`**  
 Looper: clear loop
 
-**`EX.LOOP.REV loop`**  
+**`EX.LP.REV loop`**  
 Looper: toggle reverse
 
-**`EX.LOOP.DOWN loop`**  
+**`EX.LP.REV? loop`**  
+Looper: check if reversed (1 - reversed, 0 otherwise)
+
+**`EX.LP.DOWN loop`**  
 Looper: toggle octave down
+
+**`EX.LP.DOWN? loop`**  
+Looper: check if octave down (1 - down, 0 otherwise)
 
 ### MIDI ops
 require a MIDI breakout
