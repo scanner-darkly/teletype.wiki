@@ -129,6 +129,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/294
 **little companion (CV Controllable / Feedback Matrix Sequencer)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/300
   
+**half awake (norns awake port)**  
+https://llllllll.co/t/teletype-code-exchange/839/711  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
