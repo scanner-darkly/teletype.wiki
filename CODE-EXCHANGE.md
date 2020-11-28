@@ -132,6 +132,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/300
 **half awake (norns awake port)**  
 https://llllllll.co/t/teletype-code-exchange/839/711  
   
+**two track polymeter sequencer with switchable key and mode**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/348  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
