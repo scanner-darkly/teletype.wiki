@@ -98,10 +98,6 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/317
 **fugetta with transposition (for just friends)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/178  
   
-**earthsea emulation**  
-https://llllllll.co/t/teletype-grid-code-exchange/10084/79  
-https://llllllll.co/t/teletype-grid-code-exchange/10084/82  
-  
 **kria remote**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/185  
   
