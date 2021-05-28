@@ -137,6 +137,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/350
 **euclidean chord sequencer**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/354  
   
+**the improbability drive**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/371  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
