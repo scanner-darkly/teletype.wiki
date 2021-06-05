@@ -140,6 +140,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/354
 **the improbability drive**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/371  
   
+**strumming**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/376  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
