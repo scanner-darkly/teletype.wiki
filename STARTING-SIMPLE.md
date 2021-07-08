@@ -91,10 +91,10 @@ This is a very low res oscilloscope but can be fun as a way to visualize your pa
 
 M:
 `A WRAP + A 1 0 15`  
-`B SCALE 0 V 5 0 7 IN`
+`B SCALE 0 V 5 0 7 IN`  
 `G.REC A 0 1 8 0 0`  
 `G.LED A B 8`  
-`M! SCALE 0 18383 200 10 PRM`
+`M! SCALE 0 16383 200 10 PRM`
 
 `A` is the current step again, `B` is the input voltage scaled to 0..7. It will scale the incoming voltage from a 0..5V range to 8 available vertical pixels. Change `V 5` to desired range. Just remember the input is unipolar, so to see full cycle of an LFO you will need to offset it.
 
