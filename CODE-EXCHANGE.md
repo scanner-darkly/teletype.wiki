@@ -143,6 +143,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/371
 **strumming**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/376  
   
+**silium (1d cellular automata sequencer/chord generator)**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/383  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
