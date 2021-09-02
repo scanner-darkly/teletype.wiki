@@ -6,6 +6,8 @@ Dedicated teletype ops will use the following 4 addresses specifically reserved 
 Pitch and velocity parameters use 14 bit precision:
 - pitch range -16384..+16384 translates to 10 octaves range (-10V..+10V using 1V/Oct)
 - max velocity is 16384
+  
+Dual algorithms have their own commands - see the section below.
 
 ---
 
@@ -122,3 +124,48 @@ note off for specified note id
 
 all notes off  
 `<address> 0x57`
+
+---
+
+### Dual Algorithms
+  
+`<side / parameter index>` is `(side << 4) | parameter index`
+  
+get current parameter value (returns 1 byte)  
+`<address> 0x5A <side / parameter index>`
+  
+get parameter min (returns 1 byte)  
+`<address> 0x5B <side / parameter index>`
+  
+get parameter max (returns 1 byte)  
+`<address> 0x5C <side / parameter index>`
+  
+set parameter X to value Y (using the actual parameter value)  
+`<address> 0x5D <side / parameter index> <value>`
+  
+set parameter X to value Y (using 0..16384 range, will be scaled to min..max by EX)  
+`<address> 0x5E <side / parameter index> <value MSB> <value LSB>`
+  
+get current algorithm - returns 1 byte  
+`<address> 0x5F <side>`
+  
+load algorithm  
+`<address> 0x60 <side> <algorithm number>`
+  
+get current algorithms (returns 2 bytes)  
+`<address> 0x61`
+  
+load algorithms  
+`<address> 0x62 <algorithm number> <algorithm number>`
+  
+load dual preset  
+`<address> 0x63 <side> <preset>`
+  
+save dual preset  
+`<address> 0x64 <side> <preset>`
+  
+take-over/release Z  
+`<address> 0x65 <side> <value 0-127, else release>`
+  
+read Z pots (returns 2x2 bytes, 15 bit results)  
+`<address> 0x66`
