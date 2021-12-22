@@ -146,6 +146,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/376
 **silium (1d cellular automata sequencer/chord generator)**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/383  
   
+**tricéphale: a pentatonic generative sequencer with three playheads for teletype and grid**  
+https://llllllll.co/t/teletype-code-exchange/839/776  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
