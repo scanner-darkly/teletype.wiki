@@ -149,6 +149,12 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/383
 **tricéphale: a pentatonic generative sequencer with three playheads for teletype and grid**  
 https://llllllll.co/t/teletype-code-exchange/839/776  
   
+**ps (pattern selectable) grid sequencer**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/397  
+  
+**drawer (sequencer with earthsea style keyboard)**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/398  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
