@@ -158,6 +158,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/398
 **minim: a playable chord sequencer and arpeggiator for monome teletype + grid**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/401  
   
+**subsequence, a chord based sequencer and cv harmonizer**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/407  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
