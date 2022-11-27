@@ -1,7 +1,7 @@
 ## Disting EX I2C Messages
 
 Dedicated teletype ops will use the following 4 addresses specifically reserved for the EX:
-- **0x41..0x44**
+- **0x41..0x44** _mw: from 0x40, see below?_
 
 Pitch and velocity parameters use 14 bit precision:
 - pitch range -16384..+16384 translates to 10 octaves range (-10V..+10V using 1V/Oct)
