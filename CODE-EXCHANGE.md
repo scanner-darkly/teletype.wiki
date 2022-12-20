@@ -167,6 +167,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/411
 **paintchip**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/412  
   
+**bounce**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/423  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
