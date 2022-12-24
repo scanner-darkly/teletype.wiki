@@ -170,6 +170,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/412
 **bounce**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/423  
   
+**plock-able trigger sequencer**  
+https://llllllll.co/t/teletype-concepts-and-thoughts/35262/38  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
