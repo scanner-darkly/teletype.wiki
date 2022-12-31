@@ -163,6 +163,7 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/407
   
 **gentle antagonism**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/411  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/428  
   
 **paintchip**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/412  
