@@ -164,6 +164,7 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/407
 **gentle antagonism**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/411  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/428  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/446  
   
 **paintchip**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/412  
@@ -176,6 +177,9 @@ https://llllllll.co/t/teletype-concepts-and-thoughts/35262/38
   
 **er braids**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/429  
+  
+**rhythm command**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/443  
   
 ## ER-301 controller scenes
 
