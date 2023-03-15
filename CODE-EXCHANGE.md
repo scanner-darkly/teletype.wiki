@@ -181,6 +181,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/429
 **rhythm command**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/443  
   
+**friend's plumeria**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/450  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
