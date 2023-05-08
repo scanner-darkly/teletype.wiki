@@ -184,6 +184,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/443
 **friend's plumeria**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/450  
   
+**make noise pressure points clone**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/452  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
