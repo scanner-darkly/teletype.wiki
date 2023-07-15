@@ -113,14 +113,28 @@ note off for the specified voice
 
 ### Voice Control (voice allocated by the disting)
 
+commands that don't specify the channel will default to channel one if the channel is not set
+
+set channel for note commands
+<address> 0x6B <channel>
+
 set voice pitch for note id  
 `<address> 0x54 <note id> <pitch MSB> <pitch LSB>`
+
+set voice pitch for note id with channel
+<address> 0x68 <channel> <note id> <pitch MSB> <pitch LSB>
 
 note on for specified note id  
 `<address> 0x55 <note id> <velocity MSB> <velocity LSB>`
 
+note on for specified note id with channel
+<address> 0x69 <channel> <note id> <velocity MSB> <velocity LSB>
+
 note off for specified note id  
 `<address> 0x56 <note id>`
+
+note off for specified note id with channel
+<address> 0x6A <channel> <note id>
 
 all notes off  
 `<address> 0x57`
