@@ -46,9 +46,28 @@ NVRAM is marked in the code using `.flash_nvram` attribute (teletype uses it [he
 `.flash_nvram` NVRAM data
 > The location of the NVRAM data, plus the size of any variables you’ve explicitly stored in there via `__attribute__((__section__(".flash_nvram")))`. The total size of flash that you wish to dedicate to NVRAM usage is configured with the linker variable `__flash_nvram_size__` (ideally set in `LDFLAGS`). 
 
+## Considerations
+
+The previous issue discussed in the [thread](https://llllllll.co/t/teletype-firmware-discussion/13961/102) was due to the ROM copy of the .data section overflowing into the .flash_nvram section. This was evidenced by the fact that the .flash_nvram section's VMA and LMA address were different (this is from looking at module/teletype.lss after building the firmware). Why reducing the number of scripts didn't fix the issue: it would only reduce the .flash_nvram size, so unless its address was also changed to a higher address, .data would still overflow into it.
+
+With the above information taken into account, here are the things we should consider in order to optimize memory consumption:
+
+- When adding constants, we reduce available ROM only (.rodata section)
+- When adding any global variables, we reduce available RAM (.data section), and if they are initialized, we reduce available ROM (.data section)
+- When adding more code, we reduce available ROM only (.text section)
+- When adding to anything stored in `nvram_data_t` (which includes the scenes stored to flash), we reduce available NVRAM (.flash_nvram section, currently fixed at 200k)
+
+To ensure we don't hit memory issues:
+
+- It's better to not initialize large arrays or do it programmatically (since this would translate into lower ROM usage)
+- We should take a look at all the dynamic memory allocation (several places in libavr32) and calculate how much is used, this should tell us how much RAM we have available (96kb total - 8kb stack - malloc = available heap)
+- If expanding the storage needed by NVRAM (such as adding more fields to the scene state), we need to check how much memory it needs and make sure we allocate enough in the `__flash_nvram_size__` linker variable (currently 200kb).
+- For any code changes we should ensure .text + .data + .rodata sections don't overflow into .flash_nvram section by comparing VMA/LMA addresses of .flash_nvram section (they should be the same).
+
+
 ## Measuring memory
 
-overall sizes/addresses;
+### overall sizes/addresses:
 
 ```
 pr -w 85 -m -t \
@@ -59,7 +78,9 @@ pr -w 85 -m -t \
 | sort -k 3
 ```
 
-VMA/LMA:
+There can be gaps between sections, for example there is a gap between the end of .rodata and the start of .flash_nvram, there is a copy of .data stored there for use at initialisation.
+
+### VMA/LMA:
 
 ```
 avr32-objdump -h teletype.elf
