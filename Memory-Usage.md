@@ -60,7 +60,7 @@ With the above information taken into account, here are the things we should con
 To ensure we don't hit memory issues:
 
 - It's better to not initialize large arrays or do it programmatically (since this would translate into lower ROM usage)
-- We should take a look at all the dynamic memory allocation (several places in libavr32) and calculate how much is used, this should tell us how much RAM we have available (96kb total - 8kb stack - malloc = available heap)
+- We should take a look at all the dynamic memory allocation (several places in libavr32) and calculate how much is used, this should tell us how much RAM we have available (96kb total - 8kb stack - malloc - .data = available heap)
 - If expanding the storage needed by NVRAM (such as adding more fields to the scene state), we need to check how much memory it needs and make sure we allocate enough in the `__flash_nvram_size__` linker variable (currently 200kb).
 - For any code changes we should ensure .text + .data + .rodata sections don't overflow into .flash_nvram section by comparing VMA/LMA addresses of .flash_nvram section (they should be the same).
 
