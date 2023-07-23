@@ -26,6 +26,26 @@ RAM usage is governed by the size of .data, .bss and .stack. These are the thing
 `.heap` all unused RAM  
 > By default all unused RAM is allocated to the heap for use with malloc and such.
 
+## ROM
+
+The flash ROM is divided into ROM and NVRAM.
+  
+The ROM contains your code and any read-only data, as well as the initial value for any read-write data. The size of ROM is primarily determined by the size of .text, .data and .rodata.
+  
+NVRAM is marked in the code using `.flash_nvram` attribute (teletype uses it [here](https://github.com/monome/teletype/blob/772b900559eee302c62069429a2b7bd089a70f68/module/flash.c#L41)). Its size is determined by the linker variable `__flash_nvram_size__` (which was decreased from the default 256kb in [this PR](https://github.com/monome/teletype/pull/252)).
+
+`.text` code  
+> This is the code segment, it contains your program.
+    
+`.data` initialised data
+> This takes the form `int x = 10;` and is stored in .data in both ROM and RAM. ROM stores the initial values and is copied into RAM after the bootloader has run.
+    
+`.rodata` read-only data
+> This takes the form `const int x = 10;` and is stored in .rodata in ROM only.
+    
+`.flash_nvram` NVRAM data
+> The location of the NVRAM data, plus the size of any variables you’ve explicitly stored in there via `__attribute__((__section__(".flash_nvram")))`. The total size of flash that you wish to dedicate to NVRAM usage is configured with the linker variable `__flash_nvram_size__` (ideally set in `LDFLAGS`). 
+
 ## Measuring memory
 
 overall sizes/addresses;
