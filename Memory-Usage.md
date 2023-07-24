@@ -9,6 +9,33 @@
 The address space is unified, so a 32-bit pointer can refer to a location in RAM or in ROM. The RAM starts at location 0x0, the ROM starts at 0x80000000 (2147483648).
   
 Every loadable or allocatable output section has two addresses. The first is the VMA, or virtual memory address. This is the address the section will have when the output file is run. The second is the LMA, or load memory address. This is the address at which the section will be loaded. In most cases the two addresses will be the same. An example of when the LMA and VMA might be different is when a data section is loaded into ROM, and then copied into RAM when the program starts up. In this case, the ROM address would be the LMA and the RAM address would be the VMA.
+  
+By taking [memory measurements](#measuring-memory) you can get a list of different memory sections with their sizes and addresses:
+
+```
+
+.comment                47            0        0x2f          0x0
+.dalign                  4            4         0x4          0x4
+.ctors                   8            8         0x8          0x8
+.dtors                   8           16         0x8         0x10
+.jcr                     4           24         0x4         0x18
+.got                     0           28         0x0         0x1c
+.data                 7484           28      0x1d3c         0x1c
+.balign                  0         7512         0x0       0x1d58
+.bss                  8064         7512      0x1f80       0x1d58
+.heap                74536        15576     0x12328       0x3cd8
+.stack                8192        90112      0x2000      0x16000
+.reset                8204   2147483648      0x200c   0x80000000
+.rela.got                0   2147491852         0x0   0x8000200c
+.init                   26   2147491852        0x1a   0x8000200c
+.text                55604   2147491880      0xd934   0x80002028
+.exception             512   2147547648       0x200   0x8000fa00
+.fini                   24   2147548160        0x18   0x8000fc00
+.rodata              16664   2147548184      0x4118   0x8000fc18
+.flash_nvram        147076   2147745792     0x23e84   0x80040000
+```
+
+See below for explanation on what the various sections represent.
 
 ## RAM
 
