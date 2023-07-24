@@ -1,4 +1,7 @@
 ## General
+
+The following is a compilation / summary of @samdoshi’s post ["AVR32 RAM and ROM usage"](https://samdoshi.com/post/2016/10/avr32-ram-and-rom-usage) and @trentgill’s [investigation](https://llllllll.co/t/teletype-firmware-discussion/13961/102) and the fix - huge thanks to both of you!
+
   
 | Module   | MCU           | RAM  | ROM   |
 |----------|---------------|------|-------|
