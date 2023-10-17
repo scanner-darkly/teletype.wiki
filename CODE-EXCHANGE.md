@@ -187,6 +187,9 @@ https://llllllll.co/t/teletype-grid-code-exchange/10084/450
 **make noise pressure points clone**  
 https://llllllll.co/t/teletype-grid-code-exchange/10084/452  
   
+**stau (aka plaits drum buddy)**  
+https://llllllll.co/t/teletype-grid-code-exchange/10084/473  
+  
 ## ER-301 controller scenes
 
 **er-301 base controller**  
