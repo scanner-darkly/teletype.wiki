@@ -2,9 +2,10 @@
 
 The II protocol was originally created for the purpose of Teletype controlling Monome trilogy modules via i2c. It was later expanded to support other i2c devices, both as followers and as leaders (see the complete list below). This document only describes the protocol itself and does not include information on the hardware setup.  
   
-The protocol is very simple. Each device gets a unique i2c address. An i2c leader sends a command to a follower device. No acknowledgment is expected from a follower device other than what is part of the i2c protocol itself. A leader can also poll followers for data by issuing a poll request and waiting for the follower to respond.  
+The protocol is very simple. Each device gets a unique i2c address. An i2c leader sends a command to a follower device. No acknowledgement is expected from a follower device other than what is part of the i2c protocol itself. A leader can also poll followers for data by issuing a poll request and waiting for the follower to respond.  
   
 ### Format
+
 Each command uses the following format:  
   
 **`[address byte] [command byte] [data bytes (optional)]`**  
@@ -18,9 +19,11 @@ Each command uses the following format:
 `[data bytes (optional)]`  
 > Additional parameters as unsigned byte array. Optional for those commands that don't require parameters. This is sent as a byte array, so parameters of any other data types should be converted by the leader and reassembled by the follower. Or if you need to pass a signed byte you can simply cast it before sending / after receiving.  
   
-For voltage parameters -16384..16384 numeric range will produce -10V..10V voltage range. Same applies to pitch parameters where voltage is assumed to be in 1V/Oct scale (so adding 1638 will produce a result an octave higher).  
-  
-The following lists some commonly used commands - it wouldn't be practical to list every single one as there are hundreds of them. For Disting Ex you can see the complete list [here](https://github.com/scanner-darkly/teletype/wiki/DISTING-EX-I2C-SPECIFICATION). For others please refer to [Teletype source code](https://github.com/monome/teletype/tree/main/src/ops). 
+Parameter range can differ between different devices and commands. For something that translates into voltage, parameters typically use 14 bit precision, and the -16384..16384 numeric range will translate into the -10V..10V voltage range. Same applies to pitch parameters where voltage is assumed to be in 1V/Oct scale (so adding 1638 will produce a result an octave higher). 
+
+Since the i2c implementation was originally intended to only be used by a few monome modules, there was no attempt to standardize messages such as "play a note" (there was a [proposal](https://llllllll.co/t/universal-ops/13758) but it got no traction). This means that, unfortunately, different modules use different format and different commands for similar tasks. Additionally, some modules have multiple modes, so you might need to send additional commands to set the mode. For Teletype that is typically done with dedicated ops (such as `JF.MODE`), but other devices might need to take care of it themselves - see the `ii_init_` functions used by [the ansible i2c implementation](https://github.com/monome/ansible/blob/main/src/ansible_ii_leader.c) as an example of how it can be done.
+
+The following lists some commonly used commands - it wouldn't be practical to list every single one as there are hundreds of them. For Disting Ex you can see the complete list [here](https://github.com/scanner-darkly/teletype/wiki/DISTING-EX-I2C-SPECIFICATION). For others you could refer to the aforementioned ansible i2c implementation, [the multipass implementation](https://github.com/scanner-darkly/multipass/blob/526e8bfe1cd8265b37d5f3d0c9b6c91fe880c5e0/monome_euro/main.c#L587) or the [teletype source code](https://github.com/monome/teletype/tree/main/src/ops). 
   
 ### ER-301  
 Device address: `0x31..0x33` (up to 3 devices)  
