@@ -4,6 +4,8 @@ The II protocol was originally created for the purpose of Teletype controlling M
   
 The protocol is very simple. Each device gets a unique i2c address. An i2c leader sends a command to a follower device. No acknowledgement is expected from a follower device other than what is part of the i2c protocol itself. A leader can also poll followers for data by issuing a poll request and waiting for the follower to respond.  
   
+Please note that Teletype does not support multiple leaders sending messages simultaneously on the same i2c bus - you can have multiple leaders on the same bus if you only send from one leader at a time, but multiple leaders sending messages can lead to i2c not working until you power cycle.  
+  
 ### Format
 
 Each command uses the following format:  
